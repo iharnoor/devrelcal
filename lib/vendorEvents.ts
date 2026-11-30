@@ -30,7 +30,7 @@ export interface VendorGroup {
 
 /**
  * Speech / voice-AI vendor events — competitive & partnership tracking for
- * AssemblyAI. Re-researched 2026-11-29 (~08:00 PST) against each vendor's own events page.
+ * AssemblyAI. Re-researched 2026-11-30 (~08:00 PST) against each vendor's own events page.
  * These are companies that compete or overlap on STT, TTS, streaming audio, or
  * voice-agent platforms — not the Bay Area builder calendar (see events.ts).
  */
@@ -169,7 +169,7 @@ export const vendorGroups: VendorGroup[] = [
       },
     ],
     watchNote:
-      "Re-checked 2026-11-29 (PST): Speak '26 + VapiCon + VexoHacks + Deepgram×Vapi SF phone workshop (deepgram-2jm5) + SageMaker VPC webinar Nov 18 + Bolna Symphony Nov 20 remain in pastEvents2026. Deepgram Luma cal-qHEDltsO0Gr0WtD still 3 rooms (Speak Easy Dec 1 + HealthTech London Dec 3 + Student Night Dec 4 deepgram-1vir). dana Collab Hub public items (cal-PO0RBigMhSCSwFY) still Open Mic SF Dec 1 (rknv0ow1) + Level Up Phone Agent Dec 8 (8230c4ud) + Women in Robotics × Deepgram Dec 15 (xzsffrdw) only — Call Santa Dec 16 (rbaf0352) still event/get-live but private / off public cal. AIM382-S + Startup Plaza hands-on demos Dec 2–3 still on deepgram.com/events/aws-reinvent. deepgram.com/events also lists Evolve AI Summit Manila Jan 26–27 2027 + Linux Foundation Health Agents Forum Nashville Feb 24 2027 — skip trade-show / far-future “where you’ll find us” rows. workshops.deepgram.com self-paced Voice Agent workshop is evergreen content (not a dated event). Dec 1 stack: Cartesia Super Car-tesia morning + pyannoteAI webinar + Speak Easy Vegas + Open Mic SF + ElevenLabs booth window; Agora × Cartesia × PingCAP Voice AI Mixer Dec 2 evening stacks vs Deepgram Startup Plaza same day; Dec 4 Student Night sits between HealthTech/Antler/Olewave Dec 3 and Level Up Dec 8; Dec 8 Level Up Phone Agent stacks vs Cartesia Managed Agents webinar + NeurIPS After Hours. Adjacent Bay Area Dec 3: Olewave ASR Happy Hour (kvy4s2rk → events.ts) same evening as Antler × ElevenLabs After Dark — ASR engineering room Deepgram is not hosting. Rime Prism S2S Dec 5 (9q4bvnmt) still Luma HTTP 404 — do not re-add. Skip Physical AI Lab desk robot Jan 2027 (kkgr2uqe). Beyond the Cloud still HTTP 404. Skip GRAM JAM + year traps.",
+      "Re-checked 2026-11-30 (PST): Speak '26 + VapiCon + VexoHacks + Deepgram×Vapi SF phone workshop (deepgram-2jm5) + SageMaker VPC webinar Nov 18 + Bolna Symphony Nov 20 remain in pastEvents2026. Deepgram Luma cal-qHEDltsO0Gr0WtD still 3 rooms (Speak Easy Dec 1 + HealthTech London Dec 3 + Student Night Dec 4 deepgram-1vir). dana Collab Hub public items (cal-PO0RBigMhSCSwFY) still Open Mic SF Dec 1 (rknv0ow1) + Level Up Phone Agent Dec 8 (8230c4ud) + Women in Robotics × Deepgram Dec 15 (xzsffrdw) only — Call Santa Dec 16 (rbaf0352) still event/get-live but private / off public cal. AIM382-S (today Nov 30) + Startup Plaza hands-on demos Dec 2–3 still on deepgram.com/events/aws-reinvent. deepgram.com/events also lists Evolve AI Summit Manila Jan 26–27 2027 + Linux Foundation Health Agents Forum Nashville Feb 24 2027 — skip trade-show / far-future “where you’ll find us” rows. workshops.deepgram.com self-paced Voice Agent workshop is evergreen content (not a dated event). Dec 1 stack: Cartesia Super Car-tesia morning + pyannoteAI webinar + Speak Easy Vegas + Open Mic SF + ElevenLabs booth window; Agora × Cartesia × PingCAP Voice AI Mixer Dec 2 evening stacks vs Deepgram Startup Plaza same day; Dec 4 Student Night sits between HealthTech/Antler/Olewave Dec 3 and Level Up Dec 8; Dec 8 Level Up Phone Agent stacks vs Cartesia Managed Agents webinar + NeurIPS After Hours. Adjacent Bay Area Dec 3: Olewave ASR Happy Hour (kvy4s2rk → events.ts) same evening as Antler × ElevenLabs After Dark — ASR engineering room Deepgram is not hosting. Adjacent EU Dec 16: Voice Mitte 2.0 Berlin (k27039x5 → events.ts) same day as Call Santa. Rime Prism S2S Dec 5 (9q4bvnmt) still Luma HTTP 404 — do not re-add. Skip Physical AI Lab desk robot Jan 2027 (kkgr2uqe). Beyond the Cloud still HTTP 404. Skip GRAM JAM + year traps.",
   },
   {
     id: "cartesia",
@@ -458,7 +458,7 @@ export const vendorGroups: VendorGroup[] = [
     homepageUrl: "https://gladia.io/",
     events: [],
     watchNote:
-      "Re-checked 2026-11-15: Paris Voice AI Meetup with pyannoteAI × Modal (Oct 14, paris-voice-ai) remains pruned. No new dated Gladia public rooms — direct STT competitor with EU residency positioning; watch gladia.io and @gladiaio for the next EU builder night. Adjacent EU signal: Voice Mitte Berlin Nov 5 (ai-coustics × telli) → pastEvents2026 for series recurrence.",
+      "Re-checked 2026-11-30: Paris Voice AI Meetup with pyannoteAI × Modal (Oct 14, paris-voice-ai) remains pruned. No new dated Gladia public rooms — direct STT competitor with EU residency positioning; watch gladia.io and @gladiaio for the next EU builder night. Adjacent EU signal: Voice Mitte 1.0 Berlin Nov 5 (ai-coustics × telli) → pastEvents2026; NEW Voice Mitte 2.0 Dec 16 (k27039x5 → events.ts; ai-coustics × distil labs × Parloa).",
   },
   {
     id: "soniox",
