@@ -46,24 +46,23 @@ export interface PastEvent {
 }
 
 /**
- * Confirmed research date: 2026-11-30. Dates and venues sourced from
+ * Confirmed research date: 2026-12-01. Dates and venues sourced from
  * organizer domains — see sourceUrl on each event.
  */
 const scrapedEvents: CalEvent[] = [
   // Sourced live from Luma's San Francisco Bay Area discover feed, refreshed
-  // 2026-11-30 (~08:00 PST / 16:00 UTC). (api.luma.com/discover, place
+  // 2026-12-01 (~08:00 PST / 16:00 UTC). (api.luma.com/discover, place
   // discplace-BDj7GNbGlsF7Cka), filtered to AI / voice-agent-relevant
-  // listings. 62 discover entries across 3 pages. No new Bay Area
+  // listings. 67 discover entries across 3 pages. No new Bay Area
   // voice/speech rooms via discover (Antler After Dark + Women in Robotics
   // × Deepgram already tracked; Deepgram Collab Hub / Student Night /
-  // Olewave ASR Happy Hour still miss discover). NEW via voiceaispace:
-  // Voice Mitte 2.0 Berlin Dec 16 (k27039x5; ai-coustics × distil labs ×
-  // Parloa). Call Santa (rbaf0352) still event/get-live but
-  // visibility=private + off dana public cal-PO0RBigMhSCSwFY items
-  // (Open Mic / Level Up / Women in Robotics only). AGI House
-  // cal-Lv1pgYv5ITFR4tC still only Peptides Jan 23 2027 — skip.
-  // Rime Prism (9q4bvnmt) still Luma 404. Year traps: the-audio-layer +
-  // Rime×Rasa a05j8jv0 are 2025. Skipped: Voice Researchers Poker Night
+  // Olewave ASR Happy Hour still miss discover). Voice Mitte 2.0 Berlin
+  // Dec 16 (k27039x5) still tracked. Call Santa (rbaf0352) still
+  // event/get-live but visibility=private + off dana public
+  // cal-PO0RBigMhSCSwFY items (Open Mic / Level Up / Women in Robotics
+  // only). AGI House cal-Lv1pgYv5ITFR4tC still only Peptides Jan 23 2027 —
+  // skip. Rime Prism (9q4bvnmt) still Luma 404. Year traps: the-audio-layer
+  // + Rime×Rasa a05j8jv0 are 2025. Skipped: Voice Researchers Poker Night
   // (the-r68t) / Voice AI Day mixers / Telnyx / HLTH / Cartesia Agent's
   // Table + Coffee CARTesia + Agent Soundcheck / Speechmatics Women in Tech
   // (xqndyvrv still 404) / Vapi dinner+afterparty / LiveKit Colorado / Murf
@@ -77,8 +76,8 @@ const scrapedEvents: CalEvent[] = [
   // aggregators mislabel as Voice AI) / Agora Physical AI Malaysia /
   // Physical AI Lab Jan 2027 (kkgr2uqe) / later Olewave placeholders
   // without a confirmed dated ASR agenda (h28m10v5 Dec 17+ — watch via
-  // recurring). Nov 30 Topgolf + AIM382-S still live Pacific morning —
-  // prune after Pacific day ends.
+  // recurring). PRUNE 2026-12-01 Pacific morning: owned Topgolf Nov 30 +
+  // Deepgram AIM382-S → pastEvents2026 after Pacific Nov 30 end.
   {
     id: "antler-sf-after-dark-v2-building-with-voice",
     name: "Antler SF After Dark V2: Building with Voice",
@@ -386,24 +385,10 @@ export const directSubmissions: CalEvent[] = [
   // discover still 62/3; AssemblyAI cal still only m6gcrmm7; Call Santa still
   // private; Olewave Dec 17+ still generic; no prune (Topgolf + AIM382-S still
   // live Pacific morning).
-  {
-    id: "assemblyai-reinvent-voice-ai-happy-hour-topgolf-2026",
-    name: "re:Invent Voice AI Happy Hour @ Topgolf",
-    category: "meetup",
-    status: "confirmed",
-    dateLabel: "Nov 30, 6–9pm PT",
-    sortDate: "2026-11-30",
-    month: "2026-11",
-    location: "Topgolf Las Vegas at MGM Grand — Level 2 Birdie Lounge",
-    description:
-      "Owned AssemblyAI re:Invent Voice AI happy hour at Topgolf Las Vegas — drinks and informal networking with teams building voice products during AWS re:Invent week. Night before Deepgram Speak Easy (Krisp × Twilio lounge, Dec 1); strongest owned re:Invent distribution counter-move this window (luma.com/m6gcrmm7 on AssemblyAI cal-R9IQUb53FUrolUF as of 2026-11-04; hosts AssemblyAI + Vapi Events + Bluejay as of 2026-11-26).",
-    sourceUrl: "https://luma.com/m6gcrmm7",
-    sourceLabel: "luma.com",
-    note: "Registration requires approval; limited capacity",
-    topics: ["voice-agents"],
-    topicNote:
-      "Owned AssemblyAI Voice AI builder networking room at re:Invent — social format, but direct owned distribution vs Deepgram Speak Easy the following night.",
-  },
+  // 2026-12-01: owned Topgolf (m6gcrmm7) + Deepgram AIM382-S → pastEvents2026
+  // after Pacific Nov 30 end; AssemblyAI cal-R9IQUb53FUrolUF now empty; discover
+  // 67/3; Call Santa still private; Olewave Dec 17+ still generic; no new
+  // scraped/owned rooms.
 ];
 
 /**
@@ -528,7 +513,7 @@ export const recurringSeries: RecurringSeries[] = [
     sourceUrl: "https://luma.com/agi-house",
     sourceLabel: "luma.com/agi-house",
     watchNote:
-      "Re-checked 2026-11-30: public Luma calendar cal-Lv1pgYv5ITFR4tC still lists only SF × MIT Hack Day: Peptides (Jan 23 2027) — skipped (not voice/agent DevRel). Voice AI Hackathon (Sep 19) + AI Debates (aidebates still 404) remain in pastEvents2026 for voice-format recurrence watch; no new AGI House voice rooms this pass.",
+      "Re-checked 2026-12-01: public Luma calendar cal-Lv1pgYv5ITFR4tC still lists only SF × MIT Hack Day: Peptides (Jan 23 2027) — skipped (not voice/agent DevRel). Voice AI Hackathon (Sep 19) + AI Debates (aidebates still 404) remain in pastEvents2026 for voice-format recurrence watch; no new AGI House voice rooms this pass.",
   },
   {
     id: "bay-area-voice-ai-happy-hours",
@@ -541,7 +526,7 @@ export const recurringSeries: RecurringSeries[] = [
     sourceUrl: "https://www.meetup.com/bay-area-voice-ai-happy-hours/",
     sourceLabel: "meetup.com",
     watchNote:
-      "Re-checked 2026-11-30. Luma series also on Hacker Dojo cal-gb38HjVUndfwrwb (kvy4s2rk Dec 3 still confirmed ASR agenda via Meetup 317548418; h28m10v5 Dec 17 / 9l4oz604 Dec 31 / 62azy38k Jan 14 / e1lujrgl Jan 28 still generic ASR/TTS/full-duplex placeholders without a dated tech-share topic). Prefer Meetup + event/get before promoting a later date into scrapedEvents.",
+      "Re-checked 2026-12-01. Luma series also on Hacker Dojo cal-gb38HjVUndfwrwb (kvy4s2rk Dec 3 still confirmed ASR agenda via Meetup 317548418; h28m10v5 Dec 17 / 9l4oz604 Dec 31 / 62azy38k Jan 14 / e1lujrgl Jan 28 still generic ASR/TTS/full-duplex placeholders without a dated tech-share topic). Prefer Meetup + event/get before promoting a later date into scrapedEvents.",
   },
   {
     id: "lablab-ai-hackathons",
@@ -576,11 +561,25 @@ export const recurringSeries: RecurringSeries[] = [
     sourceUrl: "https://www.voiceaispace.com/events",
     sourceLabel: "voiceaispace.com",
     watchNote:
-      "Re-checked 2026-11-30 (PST): Discover 62/3 pages. No new Bay Area voice/speech rooms via discover (Antler After Dark + Women in Robotics already tracked). NEW Voice Mitte 2.0 Berlin Dec 16 (k27039x5 → scrapedEvents; ai-coustics × distil labs × Parloa). Call Santa (rbaf0352) still private / off dana public cal items. Speechmatics still co-hosts Twilio London Dec 2 (9xwcwwxz); Twilio Manchester Jan 14 2027 (tyh2byt1) tracked; xqndyvrv Women in Tech still 404; Murf Masterclass 5f4d2nvf still 404; Rime Prism 9q4bvnmt still 404; stale Vapi Social vapi-pjzk still 404. Voice AI Day SF + global VAD city mixers still skipped (no talks/demos). Ahead: owned Topgolf Nov 30 + Deepgram AIM382-S Nov 30 + Cartesia Super Car-tesia Dec 1 morning + pyannoteAI webinar Dec 1 8am PT + Deepgram Open Mic SF Dec 1 evening + Deepgram Speak Easy Dec 1 evening + ElevenLabs re:Invent booth Dec 1–3 + Deepgram Startup Plaza Dec 2–3 + Agora×Cartesia mixer Dec 2 + Twilio×Speechmatics London Dec 2 + Deepgram HealthTech Dec 3 + Antler After Dark Dec 3 + Olewave ASR Happy Hour Dec 3 + Deepgram Student Night Dec 4 + Level Up Phone Agent Dec 8 + Cartesia NeurIPS After Hours + Managed Agents Dec 8 + NYC Dec 9 double-stack (Agora Scaling + Vapi×LangChain) + Deepgram Collab Hub Dec 15–16 + Voice Mitte 2.0 Dec 16. Skip Telnyx / HLTH / Cartesia Agent's Table + Coffee CARTesia + Agent Soundcheck karaoke / ElevenCreative After Hours SF+LA+Sydney / Art Basel mixer (m1vpvbnt) / Voice Researchers Poker Night (the-r68t) / Vapi dinner+afterparty / LiveKit Colorado / Murf Falcon India / Sierra Summit / Wispr SPC / Vertical Agent Meetup / NANDA HAL / ElevenLabs LATAM + Seoul / Adopt AI Paris / Voice Connect Dubai / Cashfree×Sarvam / What to Build What to Trust (5ie1odh0) / Women in AI Beyond the Prompt (5i8fnr3e; aggregators mislabel as Voice AI assistants) / Agent Wars / EliseAI Building with Jev (ach582pi — vision panel) / Durable Agents Hack Day Diagrid (sf-2pgv) / Antler Superbloom Launch Party / AI Infrastructure Night / Agentic Code Review Demo Night / Physical AI Lab Jan 2027 (kkgr2uqe) / DuST 2027 Dutch Speech Tech Day (far) / the-audio-layer + a05j8jv0 2025 year traps. Beyond the Cloud still 404.",
+      "Re-checked 2026-12-01 (PST): Discover 67/3 pages. No new Bay Area voice/speech rooms via discover (Antler After Dark + Women in Robotics already tracked). Voice Mitte 2.0 Berlin Dec 16 (k27039x5) still tracked. Call Santa (rbaf0352) still private / off dana public cal items. Speechmatics still co-hosts Twilio London Dec 2 (9xwcwwxz); Twilio Manchester Jan 14 2027 (tyh2byt1) tracked; xqndyvrv Women in Tech still 404; Murf Masterclass 5f4d2nvf still 404; Rime Prism 9q4bvnmt still 404; stale Vapi Social vapi-pjzk still 404. Voice AI Day SF + global VAD city mixers still skipped (no talks/demos). Owned Topgolf Nov 30 + Deepgram AIM382-S → pastEvents2026; AssemblyAI cal empty. Ahead today/near-term: Cartesia Super Car-tesia Dec 1 morning + pyannoteAI webinar Dec 1 8am PT + Deepgram Open Mic SF Dec 1 evening + Deepgram Speak Easy Dec 1 evening + ElevenLabs re:Invent booth Dec 1–3 + Deepgram Startup Plaza Dec 2–3 + Agora×Cartesia mixer Dec 2 + Twilio×Speechmatics London Dec 2 + Deepgram HealthTech Dec 3 + Antler After Dark Dec 3 + Olewave ASR Happy Hour Dec 3 + Deepgram Student Night Dec 4 + Level Up Phone Agent Dec 8 + Cartesia NeurIPS After Hours + Managed Agents Dec 8 + NYC Dec 9 double-stack (Agora Scaling + Vapi×LangChain) + Deepgram Collab Hub Dec 15–16 + Voice Mitte 2.0 Dec 16. Skip Telnyx / HLTH / Cartesia Agent's Table + Coffee CARTesia + Agent Soundcheck karaoke / ElevenCreative After Hours SF+LA+Sydney / Art Basel mixer (m1vpvbnt) / Voice Researchers Poker Night (the-r68t) / Vapi dinner+afterparty / LiveKit Colorado / Murf Falcon India / Sierra Summit / Wispr SPC / Vertical Agent Meetup / NANDA HAL / ElevenLabs LATAM + Seoul / Adopt AI Paris / Voice Connect Dubai / Cashfree×Sarvam / What to Build What to Trust (5ie1odh0) / Women in AI Beyond the Prompt (5i8fnr3e; aggregators mislabel as Voice AI assistants) / Agent Wars / EliseAI Building with Jev (ach582pi — vision panel) / Durable Agents Hack Day Diagrid (sf-2pgv) / Antler Superbloom Launch Party / AI Infrastructure Night / Agentic Code Review Demo Night / Physical AI Lab Jan 2027 (kkgr2uqe) / DuST 2027 Dutch Speech Tech Day (far) / the-audio-layer + a05j8jv0 2025 year traps. Beyond the Cloud still 404.",
   },
 ];
 
 export const pastEvents2026: PastEvent[] = [
+  {
+    id: "assemblyai-reinvent-voice-ai-happy-hour-topgolf-2026",
+    name: "re:Invent Voice AI Happy Hour @ Topgolf",
+    dateLabel: "Nov 30",
+    location: "Topgolf Las Vegas at MGM Grand — Level 2 Birdie Lounge",
+    note: "Owned AssemblyAI re:Invent Voice AI happy hour (luma.com/m6gcrmm7; hosts AssemblyAI + Vapi Events + Bluejay; ended Nov 30 9pm PT) — night before Deepgram Speak Easy; kept for owned re:Invent hospitality / competitive distribution recurrence watch",
+  },
+  {
+    id: "deepgram-reinvent-aim382-voice-agent-breakout",
+    name: "End-to-end voice agents with AWS & Deepgram (AIM382-S)",
+    dateLabel: "Nov 30",
+    location: "Wynn/Encore, AIM382-S, Las Vegas, NV",
+    note: "Deepgram AWS re:Invent silent breakout AIM382-S (deepgram.com/events/aws-reinvent; ended Nov 30 12:30pm PT) — live end-to-end voice agent on Deepgram Voice Agent API + Bedrock; kept for Deepgram×AWS builder-education / re:Invent recurrence watch ahead of Startup Plaza Dec 2–3",
+  },
   {
     id: "elevenlabs-chatbot-summit-amsterdam-2026",
     name: "ElevenLabs @ Chatbot Summit Amsterdam",
@@ -1157,4 +1156,4 @@ export const pastEvents2026: PastEvent[] = [
   },
 ];
 
-export const researchDate = "2026-11-27";
+export const researchDate = "2026-12-01";
