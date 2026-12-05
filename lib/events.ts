@@ -46,25 +46,24 @@ export interface PastEvent {
 }
 
 /**
- * Confirmed research date: 2026-12-04. Dates and venues sourced from
+ * Confirmed research date: 2026-12-05. Dates and venues sourced from
  * organizer domains — see sourceUrl on each event.
  */
 const scrapedEvents: CalEvent[] = [
   // Sourced live from Luma's San Francisco Bay Area discover feed, refreshed
-  // 2026-12-04 (~08:02 PST / 16:02 UTC). (api.luma.com/discover, place
+  // 2026-12-05 (~08:00 PST / 16:00 UTC). (api.luma.com/discover, place
   // discplace-BDj7GNbGlsF7Cka), filtered to AI / voice-agent-relevant
-  // listings. 72 discover entries across 3 pages. Discover still surfaces
-  // Women in Robotics × Deepgram; Student Night / Level Up / X-MAS Santa /
-  // Olewave / Agora Full-Duplex Backchannel still miss discover. NEW via
-  // Agora cal-wYHDiuJD5JdAolS: Full-Duplex Voice AI Online Meetup w/
-  // Backchannel Session 1 (ncipxr44, Dec 7) + Session 2 (7vfcrf7v, Dec 10)
-  // — Discord technical series with Fish Audio / Oruk / AveraLabs /
-  // TurnBench / BeSimple AI. Deepgram owned cal-qHEDltsO0Gr0WtD now 4
-  // rooms (HealthTech pruned; Student Night + Level Up + Women in Robotics
-  // + X-MAS Santa remain); dana cal-PO0RBigMhSCSwFY still empty. Voice
-  // Mitte 2.0 Berlin Dec 16 (k27039x5) still tracked. AGI House
-  // cal-Lv1pgYv5ITFR4tC still only Peptides Jan 23 2027 — skip. Rime
-  // Prism (9q4bvnmt) / Speechmatics WiT (xqndyvrv) / Murf (5f4d2nvf) /
+  // listings. 79 discover entries across 4 pages. Discover still surfaces
+  // Women in Robotics × Deepgram; Level Up / X-MAS Santa / Olewave /
+  // Agora Full-Duplex Backchannel still miss discover. Agora Backchannel
+  // Full-Duplex Sessions 1–2 (ncipxr44 Dec 7 + 7vfcrf7v Dec 10) still
+  // tracked — Discord technical series with Fish Audio / Oruk /
+  // AveraLabs / TurnBench / BeSimple AI. Deepgram owned
+  // cal-qHEDltsO0Gr0WtD now 3 rooms (Student Night pruned; Level Up +
+  // Women in Robotics + X-MAS Santa remain); dana cal-PO0RBigMhSCSwFY
+  // still empty. Voice Mitte 2.0 Berlin Dec 16 (k27039x5) still tracked.
+  // AGI House cal-Lv1pgYv5ITFR4tC still only Peptides Jan 23 2027 — skip.
+  // Rime Prism (9q4bvnmt) / Speechmatics WiT (xqndyvrv) / Murf (5f4d2nvf) /
   // vapi-pjzk still Luma 404. Year traps: the-audio-layer + a05j8jv0.
   // Skipped: Voice Researchers Poker Night (the-r68t) / Voice AI Day
   // mixers / Telnyx / HLTH / Cartesia Agent's Table + Coffee CARTesia +
@@ -81,33 +80,15 @@ const scrapedEvents: CalEvent[] = [
   // (kkgr2uqe) / later Olewave placeholders without a confirmed dated
   // ASR agenda (h28m10v5 Dec 17 evening PT — still generic Paper Reading
   // and Tech Share; watch via recurring) / Postman×Anthropic Agents &
-  // APIs Hackathon Jan 29 (no voice track).
-  // PRUNE 2026-12-04 Pacific morning: Antler After Dark Dec 3 + Olewave
-  // ASR Happy Hour Dec 3 → pastEvents2026; vendor also prunes Deepgram
-  // HealthTech London / Startup Plaza + ElevenLabs booth + Antler
-  // After Dark. Owned EliseAI × AssemblyAI NYC Dec 10 (q8a12kv3) still
-  // in directSubmissions.
+  // APIs Hackathon Jan 29 (no voice track) / Sapiens human-intelligence
+  // hackathon / LangChain Persistent Agents / vLLM Agentic Inference /
+  // Swarm Engineering Hackathon (no voice track).
+  // PRUNE 2026-12-05 Pacific morning: Deepgram Student Night Dec 4
+  // (deepgram-1vir; ended Dec 4 8pm PT / Dec 5 04:00Z) → pastEvents2026.
+  // Owned EliseAI × AssemblyAI NYC Dec 10 (q8a12kv3) still in
+  // directSubmissions.
   {
-    id: "deepgram-student-night-build-with-voice-ai-sf-dec2026",
-    name: "Build with Voice AI: Deepgram Student Night",
-    category: "meetup",
-    status: "confirmed",
-    dateLabel: "Dec 4, 5:30–8pm PT",
-    sortDate: "2026-12-04",
-    month: "2026-12",
-    location: "Deepgram SF Collab Hub, 505 Howard St, San Francisco",
-    description:
-      "Deepgram-owned SF student voice-API build night — small teams hack a themed voice demo on Deepgram’s newest voice APIs, then Q&A with Deepgram engineers/researchers; attendees get direct consideration for Deepgram’s summer 2027 internship process. NEW 2026-11-26 on Deepgram Luma cal-qHEDltsO0Gr0WtD (luma.com/deepgram-1vir; missed Bay Area discover); day after Antler × ElevenLabs After Dark / Olewave ASR Happy Hour — strongest near-term Deepgram student / early-career voice-builder recruiting + API mindshare signal at the SoMa hub.",
-    sourceUrl: "https://luma.com/deepgram-1vir",
-    sourceLabel: "luma.com",
-    note: "Registration requires approval; ~50 spots; bring a laptop",
-    topics: ["voice-agents", "stt", "streaming"],
-    topicNote:
-      "Hands-on Deepgram voice-API build night aimed at students — direct STT / voice-agent DevRel + early-career mindshare, not a generic campus mixer.",
-  },
-  {
-    id: "agora-backchannel-full-duplex-voice-ai-session1-dec2026",
-    name: "Full-Duplex Voice AI Online Meetup w/ Backchannel · Session 1",
+    id: "agora-backchannel-full-duplex-voice-ai-session1-dec2026",    name: "Full-Duplex Voice AI Online Meetup w/ Backchannel · Session 1",
     category: "meetup",
     status: "confirmed",
     dateLabel: "Dec 7, 7–9pm PT",
@@ -380,9 +361,12 @@ export const directSubmissions: CalEvent[] = [
   // (ncipxr44 Dec 7 + 7vfcrf7v Dec 10) → scraped; Deepgram owned cal now 4
   // rooms after HealthTech prune; Olewave h28m10v5 Dec 17 still generic;
   // AGI House Peptides still skip.
+  // 2026-12-05: Deepgram Student Night (deepgram-1vir) → pastEvents2026 after
+  // Pacific Dec 4 8pm PT end; no new owned rooms (q8a12kv3 still sole
+  // AssemblyAI cal item); discover 79/4; Deepgram owned cal now 3 rooms;
+  // Olewave h28m10v5 Dec 17 still generic; AGI House Peptides still skip.
   {
-    id: "eliseai-assemblyai-voice-ai-stack-nyc-dec2026",
-    name: "The Voice AI Stack: Building with EliseAI & AssemblyAI",
+    id: "eliseai-assemblyai-voice-ai-stack-nyc-dec2026",    name: "The Voice AI Stack: Building with EliseAI & AssemblyAI",
     category: "meetup",
     status: "confirmed",
     dateLabel: "Dec 10, 6–9pm ET",
@@ -522,7 +506,7 @@ export const recurringSeries: RecurringSeries[] = [
     sourceUrl: "https://luma.com/agi-house",
     sourceLabel: "luma.com/agi-house",
     watchNote:
-      "Re-checked 2026-12-04: public Luma calendar cal-Lv1pgYv5ITFR4tC still lists only SF × MIT Hack Day: Peptides (Jan 23 2027) — skipped (not voice/agent DevRel). Voice AI Hackathon (Sep 19) + AI Debates (aidebates still 404) remain in pastEvents2026 for voice-format recurrence watch; no new AGI House voice rooms this pass.",
+      "Re-checked 2026-12-05: public Luma calendar cal-Lv1pgYv5ITFR4tC still lists only SF × MIT Hack Day: Peptides (Jan 23 2027) — skipped (not voice/agent DevRel). Voice AI Hackathon (Sep 19) + AI Debates (aidebates still 404) remain in pastEvents2026 for voice-format recurrence watch; no new AGI House voice rooms this pass.",
   },
   {
     id: "bay-area-voice-ai-happy-hours",
@@ -535,7 +519,7 @@ export const recurringSeries: RecurringSeries[] = [
     sourceUrl: "https://www.meetup.com/bay-area-voice-ai-happy-hours/",
     sourceLabel: "meetup.com",
     watchNote:
-      "Re-checked 2026-12-04. Luma series on Hacker Dojo cal-gb38HjVUndfwrwb: kvy4s2rk Dec 3 ASR Architecture & Word Timestamps → pastEvents2026; h28m10v5 Dec 17 evening PT / 9l4oz604 Dec 31 / 62azy38k Jan 14 / e1lujrgl Jan 28 still generic “Paper Reading and Tech Share” placeholders without a dated tech-share topic. Prefer Meetup + event/get before promoting a later date into scrapedEvents.",
+      "Re-checked 2026-12-05. Luma series on Hacker Dojo cal-gb38HjVUndfwrwb: kvy4s2rk Dec 3 ASR Architecture & Word Timestamps → pastEvents2026; h28m10v5 Dec 17 evening PT / 9l4oz604 Dec 31 / 62azy38k Jan 14 / e1lujrgl Jan 28 still generic “Paper Reading and Tech Share” placeholders without a dated tech-share topic (series body still mentions ASR/TTS/full-duplex but no dated paper/tech-share agenda). Prefer Meetup + event/get before promoting a later date into scrapedEvents.",
   },
   {
     id: "lablab-ai-hackathons",
@@ -570,11 +554,18 @@ export const recurringSeries: RecurringSeries[] = [
     sourceUrl: "https://www.voiceaispace.com/events",
     sourceLabel: "voiceaispace.com",
     watchNote:
-      "Re-checked 2026-12-04 (PST): Discover 72/3 pages. Women in Robotics still on discover; Student Night / Level Up / X-MAS Santa / Agora Full-Duplex Backchannel still miss discover. NEW Agora Backchannel Full-Duplex Sessions 1–2 (ncipxr44 Dec 7 + 7vfcrf7v Dec 10) tracked. Voice Mitte 2.0 Berlin Dec 16 (k27039x5) still tracked. Deepgram owned cal-qHEDltsO0Gr0WtD now 4 rooms after HealthTech prune (Student Night + Level Up + Women in Robotics + X-MAS Santa); dana public items empty. Speechmatics WiT xqndyvrv / Murf 5f4d2nvf / Rime Prism 9q4bvnmt / stale Vapi Social vapi-pjzk still 404. Voice AI Day SF + global VAD city mixers still skipped (no talks/demos). Owned EliseAI × AssemblyAI NYC Dec 10 (q8a12kv3) still on AssemblyAI cal. PRUNE Dec 3: Antler After Dark + Olewave ASR Happy Hour + Deepgram HealthTech / Startup Plaza + ElevenLabs booth → pastEvents2026. Ahead: Deepgram Student Night Dec 4 + Agora Full-Duplex Session 1 Dec 7 + Level Up Phone Agent Dec 8 + Cartesia NeurIPS / Managed Agents Dec 8 + NYC Dec 9 (Agora Scaling + Vapi×LangChain) + Agora Full-Duplex Session 2 Dec 10 morning + owned EliseAI×AssemblyAI Dec 10 evening + Deepgram Collab Hub Dec 15–16 + Voice Mitte 2.0 Dec 16. Skip Telnyx / HLTH / Cartesia Agent's Table + Coffee CARTesia + Agent Soundcheck karaoke / ElevenCreative After Hours SF+LA+Sydney / Art Basel mixer (m1vpvbnt) / Voice Researchers Poker Night (the-r68t) / Vapi dinner+afterparty / LiveKit Colorado / Murf Falcon India / Sierra Summit / Wispr SPC / Vertical Agent Meetup / NANDA HAL / ElevenLabs LATAM + Seoul / Adopt AI Paris / Voice Connect Dubai / Cashfree×Sarvam / What to Build What to Trust (5ie1odh0) / Women in AI Beyond the Prompt (5i8fnr3e; aggregators mislabel as Voice AI assistants) / Agent Wars / EliseAI Building with Jev (ach582pi — vision panel) / Durable Agents Hack Day Diagrid (sf-2pgv) / Antler Superbloom Launch Party / AI Infrastructure Night / Agentic Code Review Demo Night / Physical AI Lab Jan 2027 (kkgr2uqe) / Agora Physical AI Hackathon Korea (wjdcuwk4) / Postman×Anthropic Agents & APIs Hackathon Jan 29 / DuST 2027 Dutch Speech Tech Day (far) / the-audio-layer + a05j8jv0 2025 year traps. Beyond the Cloud still 404.",
+      "Re-checked 2026-12-05 (PST): Discover 79/4 pages. Women in Robotics still on discover; Level Up / X-MAS Santa / Agora Full-Duplex Backchannel still miss discover. Agora Backchannel Full-Duplex Sessions 1–2 (ncipxr44 Dec 7 + 7vfcrf7v Dec 10) still tracked. Voice Mitte 2.0 Berlin Dec 16 (k27039x5) still tracked. Deepgram owned cal-qHEDltsO0Gr0WtD now 3 rooms (Level Up + Women in Robotics + X-MAS Santa; Student Night pruned). dana public items empty. Speechmatics WiT xqndyvrv / Murf 5f4d2nvf / Rime Prism 9q4bvnmt / stale Vapi Social vapi-pjzk still 404. Voice AI Day SF + global VAD city mixers still skipped (no talks/demos). Owned EliseAI × AssemblyAI NYC Dec 10 (q8a12kv3) still on AssemblyAI cal. PRUNE Dec 4: Deepgram Student Night (deepgram-1vir) → pastEvents2026. Ahead: Agora Full-Duplex Session 1 Dec 7 + Level Up Phone Agent Dec 8 + Cartesia NeurIPS / Managed Agents Dec 8 + NYC Dec 9 (Agora Scaling + Vapi×LangChain) + Agora Full-Duplex Session 2 Dec 10 morning + owned EliseAI×AssemblyAI Dec 10 evening + Deepgram Collab Hub Dec 15–16 + Voice Mitte 2.0 Dec 16. Skip Telnyx / HLTH / Cartesia Agent's Table + Coffee CARTesia + Agent Soundcheck karaoke / ElevenCreative After Hours SF+LA+Sydney / Art Basel mixer (m1vpvbnt) / Voice Researchers Poker Night (the-r68t) / Vapi dinner+afterparty / LiveKit Colorado / Murf Falcon India / Sierra Summit / Wispr SPC / Vertical Agent Meetup / NANDA HAL / ElevenLabs LATAM + Seoul / Adopt AI Paris / Voice Connect Dubai / Cashfree×Sarvam / What to Build What to Trust (5ie1odh0) / Women in AI Beyond the Prompt (5i8fnr3e; aggregators mislabel as Voice AI assistants) / Agent Wars / EliseAI Building with Jev (ach582pi — vision panel) / Durable Agents Hack Day Diagrid (sf-2pgv) / Antler Superbloom Launch Party / AI Infrastructure Night / Agentic Code Review Demo Night / Physical AI Lab Jan 2027 (kkgr2uqe) / Agora Physical AI Hackathon Korea (wjdcuwk4) / Postman×Anthropic Agents & APIs Hackathon Jan 29 / DuST 2027 Dutch Speech Tech Day (far) / the-audio-layer + a05j8jv0 2025 year traps. Beyond the Cloud still 404.",
   },
 ];
 
 export const pastEvents2026: PastEvent[] = [
+  {
+    id: "deepgram-student-night-build-with-voice-ai-sf-dec2026",
+    name: "Build with Voice AI: Deepgram Student Night",
+    dateLabel: "Dec 4",
+    location: "Deepgram SF Collab Hub, 505 Howard St, San Francisco",
+    note: "Deepgram-owned SF student voice-API build night with internship pipeline (luma.com/deepgram-1vir; ended Dec 4 8pm PT) — kept for Deepgram Collab Hub early-career / student voice-builder recruiting + API mindshare recurrence watch",
+  },
   {
     id: "antler-sf-after-dark-v2-building-with-voice",
     name: "Antler SF After Dark V2: Building with Voice",
