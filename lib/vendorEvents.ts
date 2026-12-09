@@ -30,7 +30,7 @@ export interface VendorGroup {
 
 /**
  * Speech / voice-AI vendor events — competitive & partnership tracking for
- * AssemblyAI. Re-researched 2026-12-08 (~08:00 PST) against each vendor's own events page.
+ * AssemblyAI. Re-researched 2026-12-09 (~08:00 PST) against each vendor's own events page.
  * These are companies that compete or overlap on STT, TTS, streaming audio, or
  * voice-agent platforms — not the Bay Area builder calendar (see events.ts).
  */
@@ -42,20 +42,6 @@ export const vendorGroups: VendorGroup[] = [
     homepageUrl: "https://luma.com/deepgram",
     events: [
       {
-        id: "deepgram-vapi-level-up-phone-agent-sf-dec2026",
-        name: "Level Up Your Phone Agent — Deepgram × Vapi × n8n",
-        dateLabel: "Dec 8, 6–9pm PT",
-        sortDate: "2026-12-08",
-        format: "in-person",
-        location: "Deepgram SF Collab Hub, 505 Howard St Suite 100, San Francisco",
-        description:
-          "SF Collab Hub phone-agent build night co-hosted by dana + Vitali Korezki with Deepgram, Vapi, and n8n — stations for first phone agent, Vapi tools/function calling, and n8n workflows. NEW 2026-11-23 via dana hosting; CAL REFRESH 2026-12-03: now also on Deepgram owned cal-qHEDltsO0Gr0WtD (dana cal-PO0RBigMhSCSwFY public items empty). Explicit follow-on to Nov 17 Deepgram × Vapi workshop (deepgram-2jm5 → pastEvents2026). Same calendar day as Cartesia Managed Agents webinar (NeurIPS After Hours → pastEvents2026) — strongest near-term Deepgram×Vapi Bay Area phone-agent education signal after Open Mic Dec 1 / Agora Full-Duplex Session 1 → pastEvents2026 (luma.com/8230c4ud; event/get Dec 8 6–9pm PT).",
-        status: "confirmed",
-        sourceUrl: "https://luma.com/8230c4ud",
-        sourceLabel: "luma.com",
-        topics: ["voice-agents", "stt", "streaming"],
-      },
-      {
         id: "deepgram-women-in-robotics-talking-robot-sf-dec2026",
         name: "Women in Robotics × Deepgram — Talking Cardboard Robot",
         dateLabel: "Dec 15, 6–8:30pm PT",
@@ -63,7 +49,7 @@ export const vendorGroups: VendorGroup[] = [
         format: "in-person",
         location: "Deepgram SF Collab Hub, 505 Howard St Suite 100, San Francisco",
         description:
-          "Women in Robotics × Deepgram build night — assemble a talking cardboard robot on Deepgram voice stack plus a first look at the Physical AI Lab starting in January (luma.com/xzsffrdw; event/get Dec 15 6–8:30pm PT). CAL REFRESH 2026-12-03: now on Deepgram owned cal-qHEDltsO0Gr0WtD + Bay Area discover (previously dana-only hosting). Post–re:Invent SoMa physical-AI + speech mindshare after Level Up Phone Agent Dec 8.",
+          "Women in Robotics × Deepgram build night — assemble a talking cardboard robot on Deepgram voice stack plus a first look at the Physical AI Lab starting in January (luma.com/xzsffrdw; event/get Dec 15 6–8:30pm PT). CAL REFRESH 2026-12-03: now on Deepgram owned cal-qHEDltsO0Gr0WtD + Bay Area discover (previously dana-only hosting). Post–Level Up Phone Agent (→ pastEvents2026) SoMa physical-AI + speech mindshare before X-MAS Santa Dec 16.",
         status: "confirmed",
         sourceUrl: "https://luma.com/xzsffrdw",
         sourceLabel: "luma.com",
@@ -77,7 +63,7 @@ export const vendorGroups: VendorGroup[] = [
         format: "in-person",
         location: "Deepgram SF Collab Hub, 505 Howard St Suite 100, San Francisco",
         description:
-          "Collab Hub holiday phone-agent build night hosted by dana — ship a real dialable Santa phone line for kids (luma.com/rbaf0352; TIME CORRECTION 2026-12-06: event/get Dec 16 6–8pm PT, was 7:30pm end). TITLE/STATUS REFRESH 2026-12-03: retitled “X-MAS PARTY: LEAVE WITH CUSTOM SANTA PHONE NUMBER”, visibility=public again, and now on Deepgram owned cal-qHEDltsO0Gr0WtD (dana public cal items empty). Seasonal follow-on to Dec 8 Level Up Phone Agent / Nov 17 Deepgram × Vapi phone workshop — strongest near-term post–re:Invent Bay Area phone voice-agent education signal at the hub.",
+          "Collab Hub holiday phone-agent build night hosted by dana — ship a real dialable Santa phone line for kids (luma.com/rbaf0352; TIME CORRECTION 2026-12-06: event/get Dec 16 6–8pm PT, was 7:30pm end). TITLE/STATUS REFRESH 2026-12-03: retitled “X-MAS PARTY: LEAVE WITH CUSTOM SANTA PHONE NUMBER”, visibility=public again, and now on Deepgram owned cal-qHEDltsO0Gr0WtD (dana public cal items empty). Seasonal follow-on to Dec 8 Level Up Phone Agent (→ pastEvents2026) / Nov 17 Deepgram × Vapi phone workshop — strongest near-term Bay Area phone voice-agent education signal remaining at the hub after Level Up prune.",
         status: "confirmed",
         sourceUrl: "https://luma.com/rbaf0352",
         sourceLabel: "luma.com",
@@ -85,30 +71,16 @@ export const vendorGroups: VendorGroup[] = [
       },
     ],
     watchNote:
-      "Re-checked 2026-12-08 (PST): Speak '26 + VapiCon + VexoHacks + Deepgram×Vapi SF phone workshop (deepgram-2jm5) + SageMaker VPC webinar Nov 18 + Bolna Symphony Nov 20 + AIM382-S Nov 30 + Open Mic SF Dec 1 (rknv0ow1) + Speak Easy Dec 1 + Agora×Cartesia mixer Dec 2 + HealthTech London Dec 3 (fimimqjw) + Startup Plaza Dec 2–3 + Student Night Dec 4 (deepgram-1vir) + Agora Full-Duplex Session 1 Dec 7 (ncipxr44) remain in pastEvents2026. Deepgram Luma cal-qHEDltsO0Gr0WtD still 3 rooms (Level Up Dec 8 8230c4ud + Women in Robotics Dec 15 xzsffrdw + X-MAS Santa Dec 16 rbaf0352; X-MAS end 8pm PT). dana Collab Hub public items (cal-PO0RBigMhSCSwFY) still empty — prefer Deepgram owned cal. deepgram.com/events still lists Evolve AI Summit Manila Jan 26–27 2027 + Linux Foundation Health Agents Forum Nashville Feb 24 2027 — skip trade-show / far-future “where you’ll find us” rows. workshops.deepgram.com self-paced Voice Agent workshop is evergreen content (not a dated event). Near-term: Dec 8 Level Up stacks vs Cartesia Managed Agents (NeurIPS After Hours → pastEvents2026). Adjacent owned AssemblyAI: EliseAI × AssemblyAI NYC Voice AI Stack Dec 10 (q8a12kv3 → events.ts) same day as Agora Full-Duplex Session 2 (7vfcrf7v). Adjacent EU Dec 16: Voice Mitte 2.0 Berlin (k27039x5 → events.ts) same day as X-MAS Santa. Rime Prism S2S Dec 5 (9q4bvnmt) still Luma HTTP 404 — do not re-add. Skip Physical AI Lab desk robot Jan 2027 (kkgr2uqe; still private). Beyond the Cloud still HTTP 404. Skip GRAM JAM + year traps.",
+      "Re-checked 2026-12-09 (PST): Speak '26 + VapiCon + VexoHacks + Deepgram×Vapi SF phone workshop (deepgram-2jm5) + SageMaker VPC webinar Nov 18 + Bolna Symphony Nov 20 + AIM382-S Nov 30 + Open Mic SF Dec 1 (rknv0ow1) + Speak Easy Dec 1 + Agora×Cartesia mixer Dec 2 + HealthTech London Dec 3 (fimimqjw) + Startup Plaza Dec 2–3 + Student Night Dec 4 (deepgram-1vir) + Agora Full-Duplex Session 1 Dec 7 (ncipxr44) + Level Up Phone Agent Dec 8 (8230c4ud) remain in pastEvents2026. Deepgram Luma cal-qHEDltsO0Gr0WtD now 2 rooms (Women in Robotics Dec 15 xzsffrdw + X-MAS Santa Dec 16 rbaf0352; X-MAS end 8pm PT). dana Collab Hub public items (cal-PO0RBigMhSCSwFY) still empty — prefer Deepgram owned cal. deepgram.com/events upcoming empty after filter (Speak '26 past); skip Evolve Manila / LF Health Agents Forum Nashville trade-show rows if resurfaced. workshops.deepgram.com self-paced Voice Agent workshop is evergreen content (not a dated event). Adjacent owned AssemblyAI: EliseAI × AssemblyAI NYC Voice AI Stack Dec 10 (q8a12kv3 → events.ts) same day as Agora Full-Duplex Session 2 (7vfcrf7v). Adjacent EU Dec 16: Voice Mitte 2.0 Berlin (k27039x5 → events.ts) same day as X-MAS Santa. Adjacent Twilio: Voice AI Hackathon through Jan 25 2027 (twilio.devpost.com → events.ts). Rime Prism S2S Dec 5 (9q4bvnmt) still Luma HTTP 404 — do not re-add. Skip Physical AI Lab desk robot Jan 2027 (kkgr2uqe; still private) + Voxel51×Deepgram Physical AI Mar/Jul 2027 (vision/robotics, not speech). Beyond the Cloud still HTTP 404. Skip GRAM JAM + year traps.",
   },
   {
     id: "cartesia",
     company: "Cartesia",
     category: "TTS / real-time voice models",
     homepageUrl: "https://luma.com/cartesia",
-    events: [
-      {
-        id: "cartesia-managed-agents-webinar",
-        name: "[Webinar] Introducing Managed Agents — Cartesia",
-        dateLabel: "Dec 8, 10–11am PT",
-        sortDate: "2026-12-08",
-        format: "virtual",
-        description:
-          "Cartesia product webinar launching Managed Agents — packaging STT/LLM/TTS, latency, interruptions, and turn-taking so teams ship voice agents without assembling the stack. Live zero-to-conversation demo plus early builder use cases. DATE CORRECTION 2026-11-17: live event/get (94y4it1j) + Cartesia cal-EeDJt2cPbgGca1W moved this from Nov 17 9:30–10:30am PT to Dec 8 18:00–19:00 UTC / 10–11am PT (prior 2026-11-10 correction had been Nov 17; earlier Nov 10 listing also obsolete). Same Dec 8 as Cartesia × NeurIPS Sydney After Hours (cartesia-jic4 → pastEvents2026 after AEDT end) + Deepgram × Vapi Level Up Phone Agent SF.",
-        status: "confirmed",
-        sourceUrl: "https://luma.com/94y4it1j",
-        sourceLabel: "luma.com",
-        topics: ["voice-agents", "tts", "streaming"],
-      },
-    ],
+    events: [],
     watchNote:
-      "Re-checked 2026-12-08: Cartesia Luma cal-EeDJt2cPbgGca1W now 1 owned room — Managed Agents webinar Dec 8 10–11am PT (94y4it1j). NeurIPS Sydney After Hours Dec 8 (cartesia-jic4) → pastEvents2026 after AEDT end. Super Car-tesia Dec 1 (dztqp1c4) + Agora×Cartesia Voice AI Mixer re:Invent Dec 2 (voice-ai-mixer-awsreinvent) remain in pastEvents2026. Coffee CARTesia NYC (0960vqe8) still skip if resurfaced (voiceaispace mislabels as Multimodal Research Panel). First Look Multimodal (xrj6gzm2) + VapiCon + Bolna Symphony remain in pastEvents2026. Skip Agent’s Table (srbdv0c2) + Agent Soundcheck karaoke. Adjacent: Dec 8 Managed Agents vs Deepgram × Vapi Level Up Phone Agent SF (8230c4ud); Dec 10 Agora Full-Duplex Session 2 (7vfcrf7v) + owned EliseAI×AssemblyAI NYC (q8a12kv3); Dec 15–16 Deepgram Collab Hub Women in Robotics (xzsffrdw) + X-MAS Santa (rbaf0352). Rime Prism (9q4bvnmt) still Luma 404.",
+      "Re-checked 2026-12-09: Cartesia Luma cal-EeDJt2cPbgGca1W empty after Managed Agents webinar Dec 8 (94y4it1j) → pastEvents2026. NeurIPS Sydney After Hours Dec 8 (cartesia-jic4) also → pastEvents2026. Super Car-tesia Dec 1 (dztqp1c4) + Agora×Cartesia Voice AI Mixer re:Invent Dec 2 (voice-ai-mixer-awsreinvent) remain in pastEvents2026. Coffee CARTesia NYC (0960vqe8) still skip if resurfaced (voiceaispace mislabels as Multimodal Research Panel). First Look Multimodal (xrj6gzm2) + VapiCon + Bolna Symphony remain in pastEvents2026. Skip Agent’s Table (srbdv0c2) + Agent Soundcheck karaoke. Adjacent: Dec 9 NYC Agora Scaling + Vapi×LangChain; Dec 10 Agora Full-Duplex Session 2 (7vfcrf7v) + owned EliseAI×AssemblyAI NYC (q8a12kv3); Dec 15–16 Deepgram Collab Hub Women in Robotics (xzsffrdw) + X-MAS Santa (rbaf0352). Rime Prism (9q4bvnmt) still Luma 404.",
   },
   {
     id: "elevenlabs",
@@ -117,7 +89,7 @@ export const vendorGroups: VendorGroup[] = [
     homepageUrl: "https://elevenlabs.io/events",
     events: [],
     watchNote:
-      "Re-checked 2026-12-08: Summit NYC (Nov 11) + VapiCon + OpenRouter × ElevenLabs In Production SF (wvw8xwsi) + ElevenAgents Hackathon London (Nov 17–18) + Chatbot Summit Amsterdam (Nov 26) + re:Invent booth Dec 1–3 + Antler SF After Dark V2 Dec 3 (antlerus-fd0t) → pastEvents2026. elevenlabs.io/events still lists reinvent-2026 (ended) + Adopt AI Paris Grand Palais booth T60 (skip trade-show). elevenagents-hackathon-london still HTTP 200 (ended); chatbot-summit-amsterdam slug still 404; Build Series slugs still 404 — do not add. Skip Seoul meetup (eleven-zf2d) + ElevenCreative After Hours SF/LA/Sydney / Art Basel mixer + LATAM / Raise / Adweek / Finovate / Customer Impact Summit. No new dated ElevenLabs-owned builder rooms after Antler prune — adjacent Bay Area: Agora Full-Duplex Session 2 Dec 10 (7vfcrf7v; Session 1 → pastEvents2026) + Level Up Phone Agent Dec 8 (8230c4ud) + Collab Hub Dec 15–16 (xzsffrdw / rbaf0352). Owned EliseAI × AssemblyAI NYC Dec 10 (q8a12kv3). Rime Prism (9q4bvnmt) still Luma 404 — do not re-add.",
+      "Re-checked 2026-12-09: Summit NYC (Nov 11) + VapiCon + OpenRouter × ElevenLabs In Production SF (wvw8xwsi) + ElevenAgents Hackathon London (Nov 17–18) + Chatbot Summit Amsterdam (Nov 26) + re:Invent booth Dec 1–3 + Antler SF After Dark V2 Dec 3 (antlerus-fd0t) → pastEvents2026. elevenlabs.io/events still lists reinvent-2026 (ended) + Adopt AI Paris Grand Palais booth T60 (skip trade-show) + CES 2027 booth 11911 (Jan 6–9) + NRF 2027 booth #6806 (Jan 10–12) — skip trade-show booths. elevenagents-hackathon-london still HTTP 200 (ended); chatbot-summit-amsterdam slug still 404; Build Series slugs still 404 — do not add. Skip Seoul meetup (eleven-zf2d) + ElevenCreative After Hours SF/LA/Sydney / Art Basel mixer + LATAM / Raise / Adweek / Finovate / Customer Impact Summit. No new dated ElevenLabs-owned builder rooms after Antler prune — adjacent Bay Area: Agora Full-Duplex Session 2 Dec 10 (7vfcrf7v; Session 1 → pastEvents2026) + Collab Hub Dec 15–16 (xzsffrdw / rbaf0352). Owned EliseAI × AssemblyAI NYC Dec 10 (q8a12kv3). Rime Prism (9q4bvnmt) still Luma 404 — do not re-add.",
   },
   {
     id: "vapi",
@@ -125,20 +97,6 @@ export const vendorGroups: VendorGroup[] = [
     category: "Voice-agent platform",
     homepageUrl: "https://www.vapicon.ai/",
     events: [
-      {
-        id: "deepgram-vapi-level-up-phone-agent-sf-dec2026",
-        name: "Level Up Your Phone Agent — Deepgram × Vapi × n8n",
-        dateLabel: "Dec 8, 6–9pm PT",
-        sortDate: "2026-12-08",
-        format: "in-person",
-        location: "Deepgram SF Collab Hub, 505 Howard St Suite 100, San Francisco",
-        description:
-          "Deepgram SF Collab Hub phone-agent build night with Vapi tools/function calling + n8n workflow stations (co-hosted by dana + Vitali Korezki; Deepgram + Vapi + n8n). Follow-on to Nov 17 Deepgram × Vapi workshop (→ pastEvents2026). Not on owned Vapi cal-9jzVoVZclDCewDU — surfaces via Deepgram owned cal-qHEDltsO0Gr0WtD as of 2026-12-03 (luma.com/8230c4ud; dana public items empty). Day before NYC AI Summit after-hours; strongest near-term Vapi Bay Area phone-agent education signal after VapiCon week.",
-        status: "confirmed",
-        sourceUrl: "https://luma.com/8230c4ud",
-        sourceLabel: "luma.com",
-        topics: ["voice-agents", "stt", "streaming"],
-      },
       {
         id: "vapi-ai-summit-nyc-after-hours",
         name: "THE AI SUMMIT — After hours (Vapi × LangChain)",
@@ -155,7 +113,7 @@ export const vendorGroups: VendorGroup[] = [
       },
     ],
     watchNote:
-      "Re-checked 2026-12-08: VapiCon 2026 (vapi-9sdp) + Deepgram × Vapi phone workshop SF (deepgram-2jm5) + owned AssemblyAI Topgolf (m6gcrmm7; Vapi Events co-host) + Open Mic SF Dec 1 (rknv0ow1) + Deepgram Student Night Dec 4 (deepgram-1vir) + Agora Full-Duplex Session 1 Dec 7 (ncipxr44) remain in pastEvents2026. Vapi Luma cal-9jzVoVZclDCewDU still only THE AI SUMMIT After hours NYC Dec 9 (same evening as Agora Scaling Voice AI agora-ai-summit-nyc); Level Up Your Phone Agent Dec 8 SF (8230c4ud — Deepgram × Vapi × n8n) on Deepgram owned cal. Owned EliseAI × AssemblyAI NYC Dec 10 (q8a12kv3) still on AssemblyAI cal. Adjacent: Dec 10 Agora Full-Duplex Session 2 (7vfcrf7v); Dec 15–16 Collab Hub Women in Robotics + X-MAS Santa (xzsffrdw / rbaf0352 — Deepgram-only). Skip VapiCon afterparty.",
+      "Re-checked 2026-12-09: VapiCon 2026 (vapi-9sdp) + Deepgram × Vapi phone workshop SF (deepgram-2jm5) + owned AssemblyAI Topgolf (m6gcrmm7; Vapi Events co-host) + Open Mic SF Dec 1 (rknv0ow1) + Deepgram Student Night Dec 4 (deepgram-1vir) + Agora Full-Duplex Session 1 Dec 7 (ncipxr44) + Level Up Phone Agent Dec 8 (8230c4ud) remain in pastEvents2026. Vapi Luma cal-9jzVoVZclDCewDU still only THE AI SUMMIT After hours NYC Dec 9 (same evening as Agora Scaling Voice AI agora-ai-summit-nyc). Owned EliseAI × AssemblyAI NYC Dec 10 (q8a12kv3) still on AssemblyAI cal. Adjacent: Dec 10 Agora Full-Duplex Session 2 (7vfcrf7v); Dec 15–16 Collab Hub Women in Robotics + X-MAS Santa (xzsffrdw / rbaf0352 — Deepgram-only). Skip VapiCon afterparty.",
   },
   {
     id: "regal",
@@ -173,6 +131,20 @@ export const vendorGroups: VendorGroup[] = [
     homepageUrl: "https://www.twilio.com/",
     events: [
       {
+        id: "twilio-voice-ai-hackathon-dec2026-jan2027",
+        name: "Twilio Voice AI Hackathon",
+        dateLabel: "Dec 1, 2026 – Jan 25, 2027",
+        sortDate: "2026-12-01",
+        format: "virtual",
+        location: "Online (Devpost)",
+        description:
+          "NEW 2026-12-09 via twilio.devpost.com: online Voice AI hackathon to build a realtime phone voice agent using Conversation Relay or Agent Connect (also Media Streams / Elastic SIP Trunking), bring-your-own LLM, Voice AI Agent / Voice-First NPC tracks, public repo + demo video + dial-in testing. Submission window Dec 1 9am PT–Jan 25 5pm PT; judging Feb 4–16; winners Feb 19. Strongest near-term Twilio-owned global phone voice-agent builder contest after Speak Easy / London Conversations series.",
+        status: "confirmed",
+        sourceUrl: "https://twilio.devpost.com/",
+        sourceLabel: "twilio.devpost.com",
+        topics: ["voice-agents", "stt", "streaming"],
+      },
+      {
         id: "twilio-conversations-ai-era-manchester-jan2027",
         name: "Conversations in the AI era | Builder Community Meetup | Manchester",
         dateLabel: "Jan 14, 6–9pm GMT",
@@ -188,7 +160,7 @@ export const vendorGroups: VendorGroup[] = [
       },
     ],
     watchNote:
-      "Twilio UK (2026-12-08): London Dec 2 (9xwcwwxz; Speechmatics + Voice AI Space hosts) → pastEvents2026; London cal-hoJOad2gnCAn32t now only forward Feb 2 2027 (v17jb62l). Twilio Manchester cal-wFhYivlBdkN4KzO still Jan 14 2027 (tyh2byt1 — tracked above) + Mar 4 2027 (w3bpe4ae — watch). Do not invent US rows. Deepgram Speak Easy re:Invent Dec 1 (Krisp & Twilio co-host) + Open Mic SF + Startup Plaza + ElevenLabs booth + HealthTech London + Antler After Dark + Olewave ASR Happy Hour + Student Night + Agora Full-Duplex Session 1 → pastEvents2026. Adjacent: Agora Full-Duplex Session 2 Dec 10 + Level Up Phone Agent Dec 8. Watch twilio.com for US/Bay Area Assemble dates.",
+      "Twilio (2026-12-09): NEW Voice AI Hackathon on Devpost (twilio.devpost.com; Dec 1 2026–Jan 25 2027) tracked above + in events.ts. London Dec 2 (9xwcwwxz; Speechmatics + Voice AI Space hosts) → pastEvents2026; London cal-hoJOad2gnCAn32t now only forward Feb 2 2027 (v17jb62l). Twilio Manchester cal-wFhYivlBdkN4KzO still Jan 14 2027 (tyh2byt1 — tracked above) + Mar 4 2027 (w3bpe4ae — watch). Do not invent US in-person rows beyond the online hackathon. Deepgram Speak Easy re:Invent Dec 1 (Krisp & Twilio co-host) + Open Mic SF + Startup Plaza + ElevenLabs booth + HealthTech London + Antler After Dark + Olewave ASR Happy Hour + Student Night + Agora Full-Duplex Session 1 + Level Up Phone Agent → pastEvents2026. Adjacent: NYC Agora+Vapi Dec 9 + Agora Full-Duplex Session 2 Dec 10 + Collab Hub Dec 15–16. Watch twilio.com for US/Bay Area Assemble dates.",
   },
   {
     id: "agora",
@@ -226,7 +198,7 @@ export const vendorGroups: VendorGroup[] = [
       },
     ],
     watchNote:
-      "Re-checked 2026-12-08: Voice AI Mixer re:Invent Dec 2 (voice-ai-mixer-awsreinvent) + Full-Duplex Session 1 Dec 7 (ncipxr44) → pastEvents2026. cal-wYHDiuJD5JdAolS now 1 upcoming room — NYC Scaling Voice AI Dec 9 (agora-ai-summit-nyc). Session 2 Dec 10 (7vfcrf7v) still on Backchannel cal-il4uRWgN0n67QgB (tracked). Physical AI Hackathon Korea (wjdcuwk4) / Malaysia (wui8rm7g) still skip; TEMPLATE Builder Series (kyp8hfly) still off cal. Lisbon Scaling Voice AI (wqg33o39) + NYC Gemini Voice AI Workshop (voiceai-workshop-nyc-nov17) remain in pastEvents2026. Adjacent Bay Area: Level Up Phone Agent Dec 8 (8230c4ud) + Collab Hub Dec 15–16 (xzsffrdw / rbaf0352 X-MAS Santa). Adjacent owned: EliseAI × AssemblyAI NYC Dec 10 (q8a12kv3) same day as Full-Duplex Session 2. Watch agora.io + Backchannel for the next full-duplex / SF realtime voice-agent builder night.",
+      "Re-checked 2026-12-09: Voice AI Mixer re:Invent Dec 2 (voice-ai-mixer-awsreinvent) + Full-Duplex Session 1 Dec 7 (ncipxr44) → pastEvents2026. cal-wYHDiuJD5JdAolS now 1 upcoming room — NYC Scaling Voice AI Dec 9 (agora-ai-summit-nyc). Session 2 Dec 10 (7vfcrf7v) still on Backchannel cal-il4uRWgN0n67QgB (tracked). Physical AI Hackathon Korea (wjdcuwk4) / Malaysia (wui8rm7g) still skip; TEMPLATE Builder Series (kyp8hfly) still off cal. Lisbon Scaling Voice AI (wqg33o39) + NYC Gemini Voice AI Workshop (voiceai-workshop-nyc-nov17) remain in pastEvents2026. Adjacent Bay Area: Collab Hub Dec 15–16 (xzsffrdw / rbaf0352 X-MAS Santa) after Level Up → pastEvents2026. Adjacent owned: EliseAI × AssemblyAI NYC Dec 10 (q8a12kv3) same day as Full-Duplex Session 2. Adjacent Twilio Voice AI Hackathon through Jan 25 2027. Watch agora.io + Backchannel for the next full-duplex / SF realtime voice-agent builder night.",
   },
   {
     id: "signalwire",
@@ -244,7 +216,7 @@ export const vendorGroups: VendorGroup[] = [
     homepageUrl: "https://livekit.io/",
     events: [],
     watchNote:
-      "Re-checked 2026-12-08: Luma cal-G3PEa5PrYXwKXx6 still empty (Colorado Robotics Meetup livekit-gwss ended Nov 19 — still skip retrospectively). Past Audio Layer × LiveKit (audio-layer-ai-coustics-livekit, Mar 11) and 2025 the-audio-layer year trap stay skip/past. SF Tech Week co-host Solving 'voice' as an interface (Oct 7) remains in pastEvents2026. livekit.io/events still 404. No new dated LiveKit-owned voice rooms — surfaces via partner nights; VapiCon now past. LiveKit sponsors Voice AI Day mixers (still skipped — no talks/demos). Adjacent full-duplex signal: Agora Backchannel Session 2 Dec 10 (7vfcrf7v; Session 1 → pastEvents2026).",
+      "Re-checked 2026-12-09: Luma cal-G3PEa5PrYXwKXx6 still empty (Colorado Robotics Meetup livekit-gwss ended Nov 19 — still skip retrospectively). Past Audio Layer × LiveKit (audio-layer-ai-coustics-livekit, Mar 11) and 2025 the-audio-layer year trap stay skip/past. SF Tech Week co-host Solving 'voice' as an interface (Oct 7) remains in pastEvents2026. livekit.io/events still 404. No new dated LiveKit-owned voice rooms — surfaces via partner nights; VapiCon now past. LiveKit sponsors Voice AI Day mixers (still skipped — no talks/demos). Adjacent full-duplex signal: Agora Backchannel Session 2 Dec 10 (7vfcrf7v; Session 1 → pastEvents2026). Adjacent Twilio Voice AI Hackathon through Jan 25 2027.",
   },
   {
     id: "retell",
@@ -271,7 +243,7 @@ export const vendorGroups: VendorGroup[] = [
     homepageUrl: "https://pipecat.ai/",
     events: [],
     watchNote:
-      "pipecat.ai/events still shows no upcoming dated public meetups as of 2026-12-08 (“The calendar is clear — for now”); Daily Luma cal-9UmQbmvz8qvnCK3 empty. Adjacent: Deepgram×AWS SageMaker VPC webinar Nov 18 + AIM382-S re:Invent Nov 30 + Speak Easy Dec 1 + Startup Plaza Dec 2–3 (all → pastEvents2026). Past: Deepgram × Daily Flux TTS on Pipecat webinar (Sep 29) + Pipecat London CX session (Oct 1, prkbq50k). Daily/Pipecat CEO was on Speak '26 and VapiCon (both → pastEvents2026). Adjacent full-duplex: Agora Backchannel Session 2 Dec 10 (7vfcrf7v; Session 1 → pastEvents2026). Watch Speechmatics / LiveKit / Deepgram calendars and daily.co changelog.",
+      "pipecat.ai/events still shows no upcoming dated public meetups as of 2026-12-09 (“The calendar is clear — for now”); Daily Luma cal-9UmQbmvz8qvnCK3 empty. Adjacent: Deepgram×AWS SageMaker VPC webinar Nov 18 + AIM382-S re:Invent Nov 30 + Speak Easy Dec 1 + Startup Plaza Dec 2–3 (all → pastEvents2026). Past: Deepgram × Daily Flux TTS on Pipecat webinar (Sep 29) + Pipecat London CX session (Oct 1, prkbq50k). Daily/Pipecat CEO was on Speak '26 and VapiCon (both → pastEvents2026). Adjacent full-duplex: Agora Backchannel Session 2 Dec 10 (7vfcrf7v; Session 1 → pastEvents2026). Adjacent Twilio Voice AI Hackathon through Jan 25 2027. Watch Speechmatics / LiveKit / Deepgram calendars and daily.co changelog.",
   },
   {
     id: "speechmatics",
@@ -325,7 +297,7 @@ export const vendorGroups: VendorGroup[] = [
     homepageUrl: "https://luma.com/smallest.ai",
     events: [],
     watchNote:
-      "Luma calendar cal-xZRPdTa3UcyyNJE empty as of 2026-12-08. Past 2026 Bay Area pattern: Beyond Text research talks (Jun 8, Menlo Park), Voice AI Goes Global multilingual panel (Jun 15), CCW Las Vegas steakhouse afterhours with Telnyx (Jun 24), Voice AI HackSprint 2.0 (Mar 14, SF). Re-check weekly — they run SF/Menlo Park builder nights in bursts. Adjacent Bay Area: Agora Full-Duplex Session 2 Dec 10 (7vfcrf7v) + Collab Hub Dec 8 Level Up Phone Agent (8230c4ud) + Dec 15–16 Women in Robotics / X-MAS Santa (xzsffrdw / rbaf0352). Rime Prism (9q4bvnmt) still Luma 404.",
+      "Luma calendar cal-xZRPdTa3UcyyNJE empty as of 2026-12-09. Past 2026 Bay Area pattern: Beyond Text research talks (Jun 8, Menlo Park), Voice AI Goes Global multilingual panel (Jun 15), CCW Las Vegas steakhouse afterhours with Telnyx (Jun 24), Voice AI HackSprint 2.0 (Mar 14, SF). Re-check weekly — they run SF/Menlo Park builder nights in bursts. Adjacent Bay Area: Agora Full-Duplex Session 2 Dec 10 (7vfcrf7v) + Collab Hub Dec 15–16 Women in Robotics / X-MAS Santa (xzsffrdw / rbaf0352); Level Up Phone Agent Dec 8 → pastEvents2026. Adjacent Twilio Voice AI Hackathon through Jan 25 2027. Rime Prism (9q4bvnmt) still Luma 404.",
   },
   {
     id: "google-cloud-speech",
@@ -334,7 +306,7 @@ export const vendorGroups: VendorGroup[] = [
     homepageUrl: "https://cloud.google.com/speech-to-text",
     events: [],
     watchNote:
-      "Re-checked 2026-12-08: Gemini Audio | At Night (Sep 24) + Agora × Google DeepMind Gemini Voice AI Workshop NYC (voiceai-workshop-nyc-nov17) remain in pastEvents2026. No new dated Google Cloud Speech / Gemini Live Bay Area builder rooms on DeepMind Luma cal-7Q5A70Bz5Idxopu (Gemini 4 sprints / Physical AI Hack / JustBuildLah / AI Engineer Europe 2027 skipped as non-speech or generic rooms). Adjacent SF signal: EliseAI × OpenAI GPT‑Live‑1 panel Nov 17 (2cbcy58l → pastEvents2026) was OpenAI realtime-voice mindshare; Deepgram Open Mic SF Dec 1 + Olewave ASR Happy Hour Dec 3 + Student Night Dec 4 + Agora Full-Duplex Session 1 → pastEvents2026; near-term Bay Area voice-builder rooms are Agora Full-Duplex Session 2 Dec 10 (7vfcrf7v) + Level Up Phone Agent Dec 8 (8230c4ud) + Collab Hub Dec 15–16 (xzsffrdw / rbaf0352). Watch Google Cloud events and Gemini Live launch webinars for follow-ons.",
+      "Re-checked 2026-12-09: Gemini Audio | At Night (Sep 24) + Agora × Google DeepMind Gemini Voice AI Workshop NYC (voiceai-workshop-nyc-nov17) remain in pastEvents2026. No new dated Google Cloud Speech / Gemini Live Bay Area builder rooms on DeepMind Luma cal-7Q5A70Bz5Idxopu (Gemini 4 sprints / Physical AI Hack / JustBuildLah / AI Engineer Europe 2027 skipped as non-speech or generic rooms). Adjacent SF signal: EliseAI × OpenAI GPT‑Live‑1 panel Nov 17 (2cbcy58l → pastEvents2026) was OpenAI realtime-voice mindshare; Deepgram Open Mic SF Dec 1 + Olewave ASR Happy Hour Dec 3 + Student Night Dec 4 + Agora Full-Duplex Session 1 → pastEvents2026; near-term Bay Area voice-builder rooms are Agora Full-Duplex Session 2 Dec 10 (7vfcrf7v) + Collab Hub Dec 15–16 (xzsffrdw / rbaf0352); Level Up Phone Agent Dec 8 → pastEvents2026. Watch Google Cloud events and Gemini Live launch webinars for follow-ons.",
   },
   {
     id: "azure-ai-speech",
@@ -352,6 +324,6 @@ export const vendorGroups: VendorGroup[] = [
     homepageUrl: "https://aws.amazon.com/transcribe/",
     events: [],
     watchNote:
-      "No Transcribe-owned dated Jul–Dec 2026 events confirmed as of 2026-12-08. Adjacent Deepgram×AWS builder education: SageMaker VPC webinar Nov 18 + AIM382-S re:Invent Nov 30 + Speak Easy Dec 1 + Startup Plaza Dec 2–3 (all → pastEvents2026). Multi-Model Hackathon + AGNTCon + Snowflake multimodal + Do Not Disturb Phone Use + Speech to Ship + owned Topgolf + Open Mic SF + Super Car-tesia + pyannoteAI webinar + Agora mixer + Antler After Dark + Olewave ASR Happy Hour + ElevenLabs booth + Student Night + Agora Full-Duplex Session 1 remain in pastEvents2026. Adjacent Bay Area: Agora Full-Duplex Session 2 Dec 10 (7vfcrf7v) + Level Up Phone Agent Dec 8 (8230c4ud) + Collab Hub Dec 15–16 (xzsffrdw / rbaf0352). Owned EliseAI×AssemblyAI NYC Dec 10 (q8a12kv3). Watch AWS Gen AI Loft SF for Amazon Connect / contact-center voice sessions. Skip Women in AI Beyond the Prompt creative-tools salon Dec 7 (5i8fnr3e; past; aggregators mislabel as Voice AI assistants) + Durable Agents Hack Day Diagrid Dec 11 (sf-2pgv — no voice) + stale Deepgram×Daily Jul 2025 year trap.",
+      "No Transcribe-owned dated Jul–Dec 2026 events confirmed as of 2026-12-09. Adjacent Deepgram×AWS builder education: SageMaker VPC webinar Nov 18 + AIM382-S re:Invent Nov 30 + Speak Easy Dec 1 + Startup Plaza Dec 2–3 (all → pastEvents2026). Multi-Model Hackathon + AGNTCon + Snowflake multimodal + Do Not Disturb Phone Use + Speech to Ship + owned Topgolf + Open Mic SF + Super Car-tesia + pyannoteAI webinar + Agora mixer + Antler After Dark + Olewave ASR Happy Hour + ElevenLabs booth + Student Night + Agora Full-Duplex Session 1 remain in pastEvents2026. Adjacent Bay Area: Agora Full-Duplex Session 2 Dec 10 (7vfcrf7v) + Collab Hub Dec 15–16 (xzsffrdw / rbaf0352); Level Up Phone Agent Dec 8 → pastEvents2026. Owned EliseAI×AssemblyAI NYC Dec 10 (q8a12kv3). Adjacent Twilio Voice AI Hackathon through Jan 25 2027. Watch AWS Gen AI Loft SF for Amazon Connect / contact-center voice sessions. Skip Women in AI Beyond the Prompt creative-tools salon Dec 7 (5i8fnr3e; past; aggregators mislabel as Voice AI assistants) + Durable Agents Hack Day Diagrid Dec 11 (sf-2pgv — no voice) + stale Deepgram×Daily Jul 2025 year trap.",
   },
 ];
