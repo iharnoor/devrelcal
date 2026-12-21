@@ -46,53 +46,44 @@ export interface PastEvent {
 }
 
 /**
- * Confirmed research date: 2026-12-18. Dates and venues sourced from
+ * Confirmed research date: 2026-12-21. Dates and venues sourced from
  * organizer domains — see sourceUrl on each event.
  */
 const scrapedEvents: CalEvent[] = [
   // Sourced live from Luma's San Francisco Bay Area discover feed, refreshed
-  // 2026-12-18 (~08:00 PST / 16:00 UTC). (api.luma.com/discover, place
+  // 2026-12-21 (~08:00 PST / 16:00 UTC). (api.luma.com/discover, place
   // discplace-BDj7GNbGlsF7Cka), filtered to AI / voice-agent-relevant
-  // listings. 43 discover entries across 2 pages. PRUNE: LiveKit × Moss
-  // (mossandlivekit) + Olewave STT Happy Hour (h28m10v5) → pastEvents2026
-  // after Dec 17 ends. NEW: Deepgram Retro Gaming with Voice AI Jan 6 2027
-  // (r2wpqpe0) on dana Collab Hub cal-PO0RBigMhSCSwFY. Deepgram owned
-  // cal-qHEDltsO0Gr0WtD still empty; dana now Retro Gaming Jan 6 + Physical
-  // AI Lab Workshop 1 Jan 12 (jpasko0b — skip; robotics-first; kkgr2uqe
-  // still 404) + Intro to Voice Jan 13 (cd364hjg — still tracked). LiveKit
-  // cal now only DevDay city rooms livekit-devday-sf / livekit-devday-london.
-  // Agora Voice AI Workshop NYC Jan 5 2027 (mdgb703u) + Twilio Voice AI
-  // Hackathon through Jan 25 2027 + DuST Mar 1 2027 still tracked. AGI House
-  // still only Peptides Jan 23 2027 — skip. Cartesia / Backchannel / Vapi /
-  // AssemblyAI / voiceaispace / Voice Mitte owned cals empty. Rime Prism /
-  // Speechmatics WiT / vapi-pjzk still 404. Year traps: the-audio-layer +
-  // a05j8jv0.
-  // Skipped: A Year in Voice (7o7gs096 — ended Dec 17 hospitality) /
-  // Bluejay × G2 × Obvious Ventures Voice AI Night (harf39g6) /
-  // Mission Control Hackathon (z93jj7oa Jan 9 — Spacefast/Linq/Anthropic
-  // general build day, no voice) / Ramp AI Eng Meetup Harnesses /
-  // Rime Off Mic Dinners NYC (go95p1au Jan 27 — hospitality) / Voice
-  // Researchers Poker Night (the-r68t Jan 13 2027) / Voice AI Day city
-  // mixers / Telnyx / HLTH / Cartesia Agent's Table + Coffee CARTesia +
-  // Agent Soundcheck / Vapi dinner+afterparty / Sierra Summit / Wispr SPC /
-  // Vertical Agent / NANDA HAL / ElevenCreative SF+LA+Sydney+Delhi / Art
-  // Basel mixer / ElevenLabs Anti Jet-Lag Club Madrid exec dinner Jan 20
-  // 2027 / Store Eleven NRF pop-up / Great Business Bake Off / Agent
-  // Factories drinks / Vercel×Factory Sleigh the Backlog / EliseAI Building
-  // with Jev / Durable Agents Hack Day Diagrid / Women in AI Beyond the
-  // Prompt / Agora Physical AI Malaysia/Korea / Physical AI Lab Workshop 1
-  // (jpasko0b) / later Olewave placeholders without a confirmed dated ASR
-  // agenda (9l4oz604 Dec 31 / 62azy38k Jan 14 / e1lujrgl Jan 28 — watch
-  // via recurring) / Murf Testing Voice Agents masterclass (falcon-jfni —
-  // ended) / Postman×Anthropic Agents & APIs Hackathon Jan 29 /
-  // AgentVerse Winterhack Finch.AI Fetch.ai-required (finch-yeg0) /
-  // AgenticCon SF Feb 25 / PlatformCon SF Feb 24 / Cloudflare × Polylane /
-  // LangChain Persistent Agents / ElevenLabs CES/NRF 2027 booths /
-  // Voxel51×Deepgram Physical AI Mar/Jul 2027 / workshops.deepgram.com
-  // LevelUp Build Lab + Evolve AI Summit Hackathon Jan 2027 portal rows /
-  // deepgram.com/events Evolve Manila + LF Health Agents Forum Nashville
-  // trade-show rows / OffScript + Beacon Hacks Jan 30 2027 HS hackathons /
-  // HackStorm Physical AI Jan 15–17 2027 (robotics-first).
+  // listings. 35 discover entries across 2 pages. NEW: Deepgram owned
+  // cal-qHEDltsO0Gr0WtD lists Voice AI in Healthcare London Feb 18 2027
+  // (741jgt75 — ambient-scribing Dec 3 fimimqjw follow-on; NiCE Cognigy
+  // co-host; voice agents for NHS/private contact-centre / triage). dana
+  // Collab Hub still Retro Gaming Jan 6 (r2wpqpe0) + Physical AI Lab
+  // Workshop 1 Jan 12 (jpasko0b — skip; robotics-first; kkgr2uqe still 404)
+  // + Intro to Voice Jan 13 (cd364hjg). LiveKit cal only DevDay city rooms
+  // livekit-devday-sf / livekit-devday-london. Agora Voice AI Workshop NYC
+  // Jan 5 2027 (mdgb703u) + Twilio Voice AI Hackathon through Jan 25 2027
+  // + DuST Mar 1 2027 still tracked. AGI House still only Peptides Jan 23
+  // 2027 — skip. Cartesia / Backchannel / Vapi / AssemblyAI / voiceaispace /
+  // Voice Mitte / Daily / Speechmatics / Smallest owned cals empty. Rime
+  // Prism / Speechmatics WiT / vapi-pjzk still 404. Year traps:
+  // the-audio-layer + a05j8jv0.
+  // Skipped: Agora Conversational AI & Physical AI Mixer @ CES 2027
+  // (agora-conversational-ai-mixer-ces2027 — Las Vegas trade-show mixer) /
+  // A Year in Voice (7o7gs096 — ended hospitality) / Bluejay × G2 × Obvious
+  // Ventures Voice AI Night (harf39g6) / Mission Control Hackathon
+  // (z93jj7oa Jan 9 — general build day, no voice) / Ramp AI Eng Meetup
+  // Harnesses / Rime Off Mic Dinners NYC (go95p1au Jan 27) + SF (rime-ln7m
+  // Feb 3 — hospitality) / Voice Researchers Poker Night (the-r68t) / Voice
+  // AI Day city mixers / ElevenLabs CES/NRF 2027 booths + Store Eleven +
+  // Anti Jet-Lag Club Madrid Jan 20 + personal-agents breakfast Jan 13 /
+  // Physical AI Lab Workshop 1 (jpasko0b) / later Olewave placeholders
+  // without a confirmed dated ASR agenda (9l4oz604 Dec 31 / 62azy38k Jan 14
+  // / e1lujrgl Jan 28 — Meetup still only past Dec 3/17 ASR rooms) /
+  // Postman×Anthropic Agents & APIs Hackathon Jan 29 / AgentVerse Winterhack
+  // (finch-yeg0) / AgenticCon SF / PlatformCon SF / New Year New MCP
+  // (mn91052a) / Evolve Manila + LF Health Agents Forum / workshops.deepgram
+  // LevelUp / Evolve portal rows / OffScript + Beacon Hacks HS / HackStorm
+  // Physical AI / DeepMind Physical AI Hack + AI Engineer Europe (non-speech).
   {
     id: "twilio-voice-ai-hackathon-dec2026-jan2027",
     name: "Twilio Voice AI Hackathon",
@@ -183,6 +174,24 @@ const scrapedEvents: CalEvent[] = [
     topics: ["voice-agents", "streaming"],
     topicNote:
       "LiveKit Agents 2.0 launch day with workshops and voice-agent builder networking across SF/London/virtual — direct realtime voice-agent platform DevRel room.",
+  },
+  {
+    id: "deepgram-voice-ai-healthcare-london-feb2027",
+    name: "Voice AI in Healthcare: From Ambient Scribing to Voice Agents — Deepgram",
+    category: "meetup",
+    status: "confirmed",
+    dateLabel: "Feb 18, 2027, 6–9pm GMT",
+    sortDate: "2027-02-18",
+    month: "2027-02",
+    location: "London, United Kingdom (exact venue on RSVP)",
+    description:
+      "Deepgram × NiCE Cognigy London healthcare Voice AI evening — follow-on to the Dec 3 ambient-scribing HealthTech session (fimimqjw → pastEvents2026), shifting to voice agents for patient contact, triage, and care navigation (NHS/private contact-centre deployments, clinical safety/governance, live simulated-patient demo + practitioner panel). NEW 2026-12-21 via Deepgram owned Luma cal-qHEDltsO0Gr0WtD (luma.com/741jgt75; event/get Feb 18 18:00–21:00 Europe/London; missed Bay Area discover / voiceaispace). Densest near-term Deepgram-owned EU healthcare voice-agent / ambient-STT industry room after Collab Hub SF builder nights; sits between LiveKit DevDay Jan 14 and DuST Mar 1.",
+    sourceUrl: "https://luma.com/741jgt75",
+    sourceLabel: "luma.com",
+    note: "Public on Deepgram owned cal (first dated owned-cal room after empty stretch); venue obfuscated until RSVP; NiCE Cognigy co-host per Luma body",
+    topics: ["voice-agents", "stt", "audio-intel"],
+    topicNote:
+      "Deepgram London healthcare programme on ambient scribing → production voice agents for triage/contact centres — direct clinical STT / voice-agent competitive DevRel room, not a CES mixer.",
   },
   {
     id: "dust-5th-dutch-speech-tech-day-mar2027",
@@ -452,6 +461,17 @@ export const directSubmissions: CalEvent[] = [
   // Lab jpasko0b still skip; later Olewave Dec 31 / Jan+ still generic;
   // AGI House Peptides still skip; skip A Year in Voice (ended) / Mission
   // Control / AgentVerse Winterhack.
+  // 2026-12-19: no commit (discover 39/2; Retro Gaming also on discover).
+  // 2026-12-20: no commit (discover 35/2; calendars unchanged).
+  // 2026-12-21: no new owned AssemblyAI rooms (cal still empty); discover
+  // 35/2; NEW Deepgram Voice AI in Healthcare London Feb 18 2027 (741jgt75)
+  // on Deepgram owned cal-qHEDltsO0Gr0WtD → scraped + Deepgram vendorEvents
+  // (NiCE Cognigy co-host; Dec 3 fimimqjw ambient-scribing follow-on);
+  // dana still Retro Gaming + Physical AI Lab Workshop 1 (skip) + Intro to
+  // Voice; Agora NYC + LiveKit DevDay + Twilio hackathon + DuST still
+  // tracked; skip Agora CES Conversational AI & Physical AI Mixer; later
+  // Olewave Dec 31 / Jan+ still generic (Meetup still no forward dated
+  // ASR agendas); AGI House Peptides still skip.
 ];
 
 /**
@@ -746,7 +766,7 @@ export const pastEvents2026: PastEvent[] = [
     name: "Voice AI in HealthTech: The Future of Ambient Intelligence",
     dateLabel: "Dec 3",
     location: "London, United Kingdom",
-    note: "Deepgram London ambient-clinical Voice AI industry session (luma.com/fimimqjw; ended Dec 3 8:30pm GMT) — kept for Deepgram London healthcare / ambient-STT programme recurrence watch",
+    note: "Deepgram London ambient-clinical Voice AI industry session (luma.com/fimimqjw; ended Dec 3 8:30pm GMT) — kept for Deepgram London healthcare / ambient-STT programme recurrence watch; Feb 18 2027 follow-on Voice AI in Healthcare voice-agents session (741jgt75) now tracked in scheduledEvents",
   },
   {
     id: "deepgram-reinvent-startup-plaza-demos",

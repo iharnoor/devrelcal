@@ -30,7 +30,7 @@ export interface VendorGroup {
 
 /**
  * Speech / voice-AI vendor events — competitive & partnership tracking for
- * AssemblyAI. Re-researched 2026-12-18 (~08:00 PST) against each vendor's own events page.
+ * AssemblyAI. Re-researched 2026-12-21 (~08:00 PST) against each vendor's own events page.
  * These are companies that compete or overlap on STT, TTS, streaming audio, or
  * voice-agent platforms — not the Bay Area builder calendar (see events.ts).
  */
@@ -49,7 +49,7 @@ export const vendorGroups: VendorGroup[] = [
         format: "in-person",
         location: "Deepgram SF Collab Hub, 505 Howard St Suite 100, San Francisco",
         description:
-          "NEW 2026-12-18 on dana Collab Hub cal-PO0RBigMhSCSwFY (luma.com/r2wpqpe0; event/get Jan 6 6–9pm PT; hosts dana + Deepgram Events): hands-on Collab Hub night to build a Zork-style interactive fiction game played by voice — STT + LLM game master + TTS, world/puzzle design, then room demos. Still off Deepgram owned cal (empty) / Bay Area discover. Densest near-term Deepgram applied STT/TTS builder room before Intro to Voice Jan 13; day after Agora NYC Voice AI Workshop Jan 5.",
+          "NEW 2026-12-18 on dana Collab Hub cal-PO0RBigMhSCSwFY (luma.com/r2wpqpe0; event/get Jan 6 6–9pm PT; hosts dana + Deepgram Events): hands-on Collab Hub night to build a Zork-style interactive fiction game played by voice — STT + LLM game master + TTS, world/puzzle design, then room demos. Still off Deepgram owned cal / Bay Area discover (also on discover as of 2026-12-19+). Densest near-term Deepgram applied STT/TTS builder room before Intro to Voice Jan 13; day after Agora NYC Voice AI Workshop Jan 5.",
         status: "confirmed",
         sourceUrl: "https://luma.com/r2wpqpe0",
         sourceLabel: "luma.com",
@@ -63,15 +63,29 @@ export const vendorGroups: VendorGroup[] = [
         format: "in-person",
         location: "Deepgram SF Collab Hub, 505 Howard St Suite 100, San Francisco",
         description:
-          "NEW 2026-12-16 on dana Collab Hub cal-PO0RBigMhSCSwFY (luma.com/cd364hjg; event/get Jan 13 6–8:30pm PT; still live 2026-12-18): beginner Collab Hub workshop covering STT → LLM → TTS, a tour of voice-AI products, then build-and-talk to a first agent on Deepgram. Still off Deepgram owned cal (empty) / Bay Area discover. Follows Retro Gaming Jan 6 (r2wpqpe0); sits between Physical AI Lab Workshop 1 Jan 12 (jpasko0b — skip) and LiveKit DevDay Jan 14.",
+          "NEW 2026-12-16 on dana Collab Hub cal-PO0RBigMhSCSwFY (luma.com/cd364hjg; event/get Jan 13 6–8:30pm PT; still live 2026-12-21): beginner Collab Hub workshop covering STT → LLM → TTS, a tour of voice-AI products, then build-and-talk to a first agent on Deepgram. Still off Deepgram owned cal / Bay Area discover. Follows Retro Gaming Jan 6 (r2wpqpe0); sits between Physical AI Lab Workshop 1 Jan 12 (jpasko0b — skip) and LiveKit DevDay Jan 14.",
         status: "confirmed",
         sourceUrl: "https://luma.com/cd364hjg",
         sourceLabel: "luma.com",
         topics: ["voice-agents", "stt", "tts"],
       },
+      {
+        id: "deepgram-voice-ai-healthcare-london-feb2027",
+        name: "Voice AI in Healthcare: From Ambient Scribing to Voice Agents — Deepgram",
+        dateLabel: "Feb 18, 2027, 6–9pm GMT",
+        sortDate: "2027-02-18",
+        format: "in-person",
+        location: "London, United Kingdom (exact venue on RSVP)",
+        description:
+          "NEW 2026-12-21 on Deepgram owned Luma cal-qHEDltsO0Gr0WtD (luma.com/741jgt75; event/get Feb 18 18:00–21:00 Europe/London; host Deepgram Events; NiCE Cognigy co-host per Luma body; missed Bay Area discover / voiceaispace): London healthcare Voice AI evening continuing the Dec 3 ambient-scribing HealthTech session (fimimqjw → pastEvents2026) into voice agents for patient contact, triage, and care navigation — NHS/private contact-centre deployments, clinical safety/governance, live simulated-patient demo + practitioner panel. First dated room back on Deepgram owned cal after empty stretch; densest EU Deepgram healthcare voice-agent / ambient-STT industry signal before DuST Mar 1.",
+        status: "confirmed",
+        sourceUrl: "https://luma.com/741jgt75",
+        sourceLabel: "luma.com",
+        topics: ["voice-agents", "stt", "audio-intel"],
+      },
     ],
     watchNote:
-      "Re-checked 2026-12-18 (PST): LiveKit × Moss + Olewave STT Happy Hour Dec 17 → pastEvents2026. X-MAS Santa (rbaf0352) + Women in Robotics (xzsffrdw) + Speak '26 + VapiCon + VexoHacks + Deepgram×Vapi SF phone workshop (deepgram-2jm5) + SageMaker VPC webinar Nov 18 + Bolna Symphony Nov 20 + AIM382-S Nov 30 + Open Mic SF Dec 1 (rknv0ow1) + Speak Easy Dec 1 + Agora×Cartesia mixer Dec 2 + HealthTech London Dec 3 (fimimqjw) + Startup Plaza Dec 2–3 + Student Night Dec 4 (deepgram-1vir) + Agora Full-Duplex Session 1 Dec 7 (ncipxr44) + Level Up Phone Agent Dec 8 (8230c4ud) + NYC Agora Scaling Dec 9 + Vapi×LangChain After hours Dec 9 + Agora Full-Duplex Session 2 Dec 10 + owned EliseAI×AssemblyAI Dec 10 remain in pastEvents2026. Deepgram Luma cal-qHEDltsO0Gr0WtD still empty; dana Collab Hub public cal-PO0RBigMhSCSwFY now Retro Gaming Jan 6 (r2wpqpe0 — tracked above) + Physical AI Lab Workshop 1 Jan 12 (jpasko0b — skip; robotics-first; kkgr2uqe still 404) + Intro to Voice Jan 13 (cd364hjg — tracked above). Skip Bluejay × Deepgram A Year in Voice holiday dinner Dec 17 (7o7gs096 — ended hospitality) + Bluejay × G2 × Obvious Voice AI Night Dec 15 (harf39g6 — ended). deepgram.com/events still Evolve Manila Jan 26–27 + LF Health Agents Forum Nashville Feb 24 — skip trade-show rows. workshops.deepgram.com self-paced Voice Agent workshop evergreen — LevelUp Build Lab + Evolve AI Summit Hackathon Jan 2027 portal rows stay skip. Adjacent: Agora Voice AI Workshop NYC Jan 5 2027 (mdgb703u → events.ts) + LiveKit DevDay Jan 14 2027 (Luma livekit-devday-sf / livekit-devday-london); Twilio Voice AI Hackathon through Jan 25 2027; DuST 2027 Mar 1 Delft (→ events.ts). Rime Prism (9q4bvnmt) still Luma 404. Skip Voxel51×Deepgram Physical AI Mar/Jul 2027. Beyond the Cloud still 404. Skip GRAM JAM + year traps.",
+      "Re-checked 2026-12-21 (PST): LiveKit × Moss + Olewave STT Happy Hour Dec 17 → pastEvents2026. X-MAS Santa (rbaf0352) + Women in Robotics (xzsffrdw) + Speak '26 + VapiCon + VexoHacks + Deepgram×Vapi SF phone workshop (deepgram-2jm5) + SageMaker VPC webinar Nov 18 + Bolna Symphony Nov 20 + AIM382-S Nov 30 + Open Mic SF Dec 1 (rknv0ow1) + Speak Easy Dec 1 + Agora×Cartesia mixer Dec 2 + HealthTech London Dec 3 (fimimqjw) + Startup Plaza Dec 2–3 + Student Night Dec 4 (deepgram-1vir) + Agora Full-Duplex Session 1 Dec 7 (ncipxr44) + Level Up Phone Agent Dec 8 (8230c4ud) + NYC Agora Scaling Dec 9 + Vapi×LangChain After hours Dec 9 + Agora Full-Duplex Session 2 Dec 10 + owned EliseAI×AssemblyAI Dec 10 remain in pastEvents2026. Deepgram owned cal-qHEDltsO0Gr0WtD now lists Voice AI in Healthcare London Feb 18 2027 (741jgt75 — tracked above; NiCE Cognigy co-host; Dec 3 fimimqjw follow-on). dana Collab Hub public cal-PO0RBigMhSCSwFY still Retro Gaming Jan 6 (r2wpqpe0 — tracked) + Physical AI Lab Workshop 1 Jan 12 (jpasko0b — skip; robotics-first; kkgr2uqe still 404) + Intro to Voice Jan 13 (cd364hjg — tracked). Skip Bluejay × Deepgram A Year in Voice holiday dinner Dec 17 (7o7gs096 — ended hospitality) + Bluejay × G2 × Obvious Voice AI Night Dec 15 (harf39g6 — ended) + Agora CES Conversational AI & Physical AI Mixer (agora-conversational-ai-mixer-ces2027). deepgram.com/events still Evolve Manila Jan 26–27 + LF Health Agents Forum Nashville Feb 24 — skip trade-show rows. workshops.deepgram.com self-paced Voice Agent workshop evergreen — LevelUp Build Lab + Evolve AI Summit Hackathon Jan 2027 portal rows stay skip. Adjacent: Agora Voice AI Workshop NYC Jan 5 2027 (mdgb703u → events.ts) + LiveKit DevDay Jan 14 2027 (Luma livekit-devday-sf / livekit-devday-london); Twilio Voice AI Hackathon through Jan 25 2027; DuST 2027 Mar 1 Delft (→ events.ts). Rime Prism (9q4bvnmt) still Luma 404. Skip Voxel51×Deepgram Physical AI Mar/Jul 2027. Beyond the Cloud still 404. Skip GRAM JAM + year traps.",
   },
   {
     id: "cartesia",
@@ -169,7 +183,7 @@ export const vendorGroups: VendorGroup[] = [
       },
     ],
     watchNote:
-      "Re-checked 2026-12-18: Voice AI Mixer re:Invent Dec 2 (voice-ai-mixer-awsreinvent) + Full-Duplex Session 1 Dec 7 (ncipxr44) + NYC Scaling Voice AI Dec 9 (agora-ai-summit-nyc) + Full-Duplex Session 2 Dec 10 (7vfcrf7v) → pastEvents2026. Agora owned cal-wYHDiuJD5JdAolS still lists Voice AI Workshop NYC Jan 5 2027 (mdgb703u — tracked above); Backchannel cal-il4uRWgN0n67QgB still empty. Physical AI Hackathon Korea (wjdcuwk4) / Malaysia (wui8rm7g) still skip; TEMPLATE Builder Series (kyp8hfly) still off cal. Lisbon Scaling Voice AI (wqg33o39) + NYC Gemini Voice AI Workshop (voiceai-workshop-nyc-nov17) remain in pastEvents2026. Adjacent Bay Area: Deepgram Retro Gaming Jan 6 (r2wpqpe0) + Intro to Voice Jan 13 (cd364hjg) + LiveKit DevDay Jan 14 2027 (Luma livekit-devday-sf / livekit-devday-london). LiveKit × Moss + Olewave STT Dec 17 + X-MAS Santa Dec 16 → pastEvents2026. Adjacent Twilio Voice AI Hackathon through Jan 25 2027. Watch agora.io + Backchannel for the next full-duplex / SF realtime voice-agent builder night.",
+      "Re-checked 2026-12-21: Voice AI Mixer re:Invent Dec 2 (voice-ai-mixer-awsreinvent) + Full-Duplex Session 1 Dec 7 (ncipxr44) + NYC Scaling Voice AI Dec 9 (agora-ai-summit-nyc) + Full-Duplex Session 2 Dec 10 (7vfcrf7v) → pastEvents2026. Agora owned cal-wYHDiuJD5JdAolS still lists Voice AI Workshop NYC Jan 5 2027 (mdgb703u — tracked above) + NEW Conversational AI & Physical AI Mixer @ CES 2027 (agora-conversational-ai-mixer-ces2027 Jan 7–8 Las Vegas — skip trade-show mixer). Backchannel cal-il4uRWgN0n67QgB still empty. Physical AI Hackathon Korea (wjdcuwk4) / Malaysia (wui8rm7g) still skip; TEMPLATE Builder Series (kyp8hfly) still off cal. Lisbon Scaling Voice AI (wqg33o39) + NYC Gemini Voice AI Workshop (voiceai-workshop-nyc-nov17) remain in pastEvents2026. Adjacent Bay Area: Deepgram Retro Gaming Jan 6 (r2wpqpe0) + Intro to Voice Jan 13 (cd364hjg) + LiveKit DevDay Jan 14 2027 (Luma livekit-devday-sf / livekit-devday-london). Adjacent Deepgram London Healthcare Feb 18 (741jgt75). LiveKit × Moss + Olewave STT Dec 17 + X-MAS Santa Dec 16 → pastEvents2026. Adjacent Twilio Voice AI Hackathon through Jan 25 2027. Watch agora.io + Backchannel for the next full-duplex / SF realtime voice-agent builder night.",
   },
   {
     id: "signalwire",
