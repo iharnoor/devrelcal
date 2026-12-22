@@ -46,22 +46,22 @@ export interface PastEvent {
 }
 
 /**
- * Confirmed research date: 2026-12-21. Dates and venues sourced from
+ * Confirmed research date: 2026-12-22. Dates and venues sourced from
  * organizer domains — see sourceUrl on each event.
  */
 const scrapedEvents: CalEvent[] = [
   // Sourced live from Luma's San Francisco Bay Area discover feed, refreshed
-  // 2026-12-21 (~08:00 PST / 16:00 UTC). (api.luma.com/discover, place
+  // 2026-12-22 (~08:00 PST / 16:00 UTC). (api.luma.com/discover, place
   // discplace-BDj7GNbGlsF7Cka), filtered to AI / voice-agent-relevant
-  // listings. 35 discover entries across 2 pages. NEW: Deepgram owned
-  // cal-qHEDltsO0Gr0WtD lists Voice AI in Healthcare London Feb 18 2027
-  // (741jgt75 — ambient-scribing Dec 3 fimimqjw follow-on; NiCE Cognigy
-  // co-host; voice agents for NHS/private contact-centre / triage). dana
-  // Collab Hub still Retro Gaming Jan 6 (r2wpqpe0) + Physical AI Lab
-  // Workshop 1 Jan 12 (jpasko0b — skip; robotics-first; kkgr2uqe still 404)
-  // + Intro to Voice Jan 13 (cd364hjg). LiveKit cal only DevDay city rooms
-  // livekit-devday-sf / livekit-devday-london. Agora Voice AI Workshop NYC
-  // Jan 5 2027 (mdgb703u) + Twilio Voice AI Hackathon through Jan 25 2027
+  // listings. 36 discover entries across 2 pages. STATUS: Agora NYC
+  // workshop Luma slug renamed mdgb703u → agora-nyc-voice-ai-workshop-jan5
+  // (old slug 404; same Jan 5 2027 5:30–8:30pm ET Agent Studio + CLI room).
+  // Deepgram owned cal still Voice AI in Healthcare London Feb 18 2027
+  // (741jgt75). dana Collab Hub still Retro Gaming Jan 6 (r2wpqpe0 — now
+  // also on Bay Area discover) + Physical AI Lab Workshop 1 Jan 12
+  // (jpasko0b — skip; robotics-first; kkgr2uqe still 404) + Intro to Voice
+  // Jan 13 (cd364hjg). LiveKit cal only DevDay city rooms livekit-devday-sf
+  // / livekit-devday-london. Twilio Voice AI Hackathon through Jan 25 2027
   // + DuST Mar 1 2027 still tracked. AGI House still only Peptides Jan 23
   // 2027 — skip. Cartesia / Backchannel / Vapi / AssemblyAI / voiceaispace /
   // Voice Mitte / Daily / Speechmatics / Smallest owned cals empty. Rime
@@ -113,10 +113,10 @@ const scrapedEvents: CalEvent[] = [
     month: "2027-01",
     location: "Midtown Manhattan, NYC (exact venue on RSVP)",
     description:
-      "Agora-owned NYC hands-on voice-agent workshop — build and test a working agent with Agora Agent Studio plus the Agora CLI (behavior / voice / model config, starter project init, local env). NEW 2026-12-14 via Agora Luma cal-wYHDiuJD5JdAolS (luma.com/mdgb703u; event/get Jan 5 5:30–8:30pm ET; missed Bay Area discover; still live 2026-12-18). Distinct from Nov 17 Agora × Google DeepMind Gemini Voice AI Workshop (voiceai-workshop-nyc-nov17 → pastEvents2026). Strongest near-term Agora-owned NYC builder-education signal after Dec Full-Duplex / Scaling rooms ended.",
-    sourceUrl: "https://luma.com/mdgb703u",
+      "Agora-owned NYC hands-on voice-agent workshop — build and test a working agent with Agora Agent Studio plus the Agora CLI (behavior / voice / model config, starter project init, local env). NEW 2026-12-14 via Agora Luma cal-wYHDiuJD5JdAolS; SLUG UPDATE 2026-12-22 — Luma url renamed mdgb703u → agora-nyc-voice-ai-workshop-jan5 (old slug HTTP 404; event/get still Jan 5 5:30–8:30pm ET; Luma title now “Build Conversational AI Agents In Minutes: Hands-On Workshop - NYC”). Distinct from Nov 17 Agora × Google DeepMind Gemini Voice AI Workshop (voiceai-workshop-nyc-nov17 → pastEvents2026). Strongest near-term Agora-owned NYC builder-education signal after Dec Full-Duplex / Scaling rooms ended.",
+    sourceUrl: "https://luma.com/agora-nyc-voice-ai-workshop-jan5",
     sourceLabel: "luma.com",
-    note: "Luma body copy still says Nov 17 2026 / 5:30–8:00pm — calendar start/end from event/get are authoritative (Jan 5 2027 5:30–8:30pm ET); RSVP required for venue",
+    note: "Luma body copy still says Nov 17 2026 / 5:30–8:00pm — calendar start/end from event/get are authoritative (Jan 5 2027 5:30–8:30pm ET); RSVP required for venue; prior slug mdgb703u 404 as of 2026-12-22",
     topics: ["voice-agents", "streaming"],
     topicNote:
       "Hands-on Agora Agent Studio + CLI voice-agent build workshop in NYC — direct realtime voice-agent platform DevRel room, not a generic AI mixer.",
@@ -131,10 +131,10 @@ const scrapedEvents: CalEvent[] = [
     month: "2027-01",
     location: "Deepgram SF Collab Hub, 505 Howard St Suite 100, San Francisco",
     description:
-      "Deepgram Collab Hub hands-on night — build a Zork-style interactive fiction game you play by voice (speech-to-text + LLM game master + text-to-speech), design rooms/puzzles/characters, then demo to the room. NEW 2026-12-18 via dana Collab Hub cal-PO0RBigMhSCSwFY (luma.com/r2wpqpe0; event/get Jan 6 6–9pm PT; hosts dana + Deepgram Events; missed Bay Area discover / Deepgram owned cal still empty). Densest near-term Deepgram-owned applied STT/TTS builder room before Intro to Voice Jan 13; sits between Agora NYC Jan 5 and Physical AI Lab Workshop 1 Jan 12 (jpasko0b — skip).",
+      "Deepgram Collab Hub hands-on night — build a Zork-style interactive fiction game you play by voice (speech-to-text + LLM game master + text-to-speech), design rooms/puzzles/characters, then demo to the room. NEW 2026-12-18 via dana Collab Hub cal-PO0RBigMhSCSwFY (luma.com/r2wpqpe0; event/get Jan 6 6–9pm PT; hosts dana + Deepgram Events; on Bay Area discover as of 2026-12-19+; still off Deepgram owned cal). Densest near-term Deepgram-owned applied STT/TTS builder room before Intro to Voice Jan 13; sits between Agora NYC Jan 5 and Physical AI Lab Workshop 1 Jan 12 (jpasko0b — skip).",
     sourceUrl: "https://luma.com/r2wpqpe0",
     sourceLabel: "luma.com",
-    note: "Public on dana Collab Hub cal; still off Bay Area discover / Deepgram owned cal",
+    note: "Public on dana Collab Hub cal; also on Bay Area discover; still off Deepgram owned cal",
     topics: ["voice-agents", "stt", "tts"],
     topicNote:
       "Hands-on STT/LLM/TTS interactive-fiction build at Deepgram Collab Hub — direct speech cascade / voice-product DevRel room, not a robotics or hospitality event.",
@@ -149,7 +149,7 @@ const scrapedEvents: CalEvent[] = [
     month: "2027-01",
     location: "Deepgram SF Collab Hub, 505 Howard St Suite 100, San Francisco",
     description:
-      "Deepgram Collab Hub beginner voice-agent workshop — cover the STT → LLM → TTS cascade, tour what builders ship with voice AI, then assemble and talk to a first agent on Deepgram (laptop required; food provided). NEW 2026-12-16 via dana Collab Hub cal-PO0RBigMhSCSwFY (luma.com/cd364hjg; event/get Jan 13 6–8:30pm PT; still live 2026-12-18; missed Bay Area discover / Deepgram owned cal still empty). Follows Retro Gaming with Voice AI Jan 6 (r2wpqpe0); sits between Physical AI Lab Workshop 1 Jan 12 (jpasko0b — skip; robotics-first) and LiveKit DevDay Jan 14.",
+      "Deepgram Collab Hub beginner voice-agent workshop — cover the STT → LLM → TTS cascade, tour what builders ship with voice AI, then assemble and talk to a first agent on Deepgram (laptop required; food provided). NEW 2026-12-16 via dana Collab Hub cal-PO0RBigMhSCSwFY (luma.com/cd364hjg; event/get Jan 13 6–8:30pm PT; still live 2026-12-22; still off Bay Area discover / Deepgram owned cal). Follows Retro Gaming with Voice AI Jan 6 (r2wpqpe0); sits between Physical AI Lab Workshop 1 Jan 12 (jpasko0b — skip; robotics-first) and LiveKit DevDay Jan 14.",
     sourceUrl: "https://luma.com/cd364hjg",
     sourceLabel: "luma.com",
     note: "Public on dana Collab Hub cal; still off Bay Area discover / Deepgram owned cal",
@@ -472,6 +472,13 @@ export const directSubmissions: CalEvent[] = [
   // tracked; skip Agora CES Conversational AI & Physical AI Mixer; later
   // Olewave Dec 31 / Jan+ still generic (Meetup still no forward dated
   // ASR agendas); AGI House Peptides still skip.
+  // 2026-12-22: no new owned AssemblyAI rooms (cal still empty); discover
+  // 36/2; Agora NYC Luma slug mdgb703u → agora-nyc-voice-ai-workshop-jan5
+  // (404 on old slug; same Jan 5 Agent Studio + CLI room) → scraped +
+  // Agora vendorEvents URL refresh; Deepgram London Healthcare + Retro
+  // Gaming (on discover) + Intro to Voice + LiveKit DevDay + Twilio
+  // hackathon + DuST still tracked; skip Agora CES mixer / Rime Off Mic /
+  // Physical AI Lab / later Olewave generics; AGI House Peptides still skip.
 ];
 
 /**
